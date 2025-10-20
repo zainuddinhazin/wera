@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WERA - The Heart of Malaysian Sports</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body class="bg-dark-bg font-poppins">
+    <!-- Header -->
+    <header class="header-bg text-white sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <img src="assets/img/logo-primary.svg" alt="WERA Logo" class="h-12">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-1">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="news.html" class="nav-link">News</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="btn-secondary text-sm">Login</button>
+                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu md:hidden">
+                <div class="flex flex-col space-y-2 py-4">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="news.html" class="nav-link">News</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white relative overflow-hidden min-h-screen flex items-center">
+        <div class="container mx-auto px-4 py-20 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="flex justify-center mb-8">
+                    <img src="assets/img/logo-primary.svg" alt="WERA Logo" class="h-32">
+                </div>
+                <p class="text-2xl md:text-4xl mb-8 font-light text-gradient reveal">The Heart of Malaysian Sports</p>
+                <p class="text-xl mb-12 opacity-90 reveal">Celebrating Excellence, Building Legacy, Uniting Malaysia Through Sports</p>
+                
+                <!-- SEA Games Countdown -->
+                <div class="bg-dark-card/80 rounded-2xl p-8 max-w-2xl mx-auto border border-dark-border reveal">
+                    <h2 class="text-2xl font-bold mb-6 brand-font text-gradient">SEA Games 2025 Countdown</h2>
+                    <div class="flex justify-center space-x-4 md:space-x-8 text-center">
+                        <div class="countdown-box">
+                            <div id="countdown-days" class="text-3xl md:text-4xl font-bold">87</div>
+                            <div class="text-sm font-medium">Days</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div id="countdown-hours" class="text-3xl md:text-4xl font-bold">14</div>
+                            <div class="text-sm font-medium">Hours</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div id="countdown-minutes" class="text-3xl md:text-4xl font-bold">32</div>
+                            <div class="text-sm font-medium">Minutes</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="py-20 section-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center brand-font text-gradient reveal">Latest Sports News</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- News Card 1 -->
+                <div class="card reveal">
+                    <div class="news-image" style="background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-white">Malaysian Athletes Prepare for SEA Games</h3>
+                        <p class="text-gray-300 mb-4">National teams intensify training ahead of the 2025 competition with world-class facilities.</p>
+                        <a href="#" class="text-accent font-semibold hover:text-white transition-colors inline-flex items-center">
+                            Read More →
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- News Card 2 -->
+                <div class="card reveal">
+                    <div class="news-image" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-white">New Training Facilities Open</h3>
+                        <p class="text-gray-300 mb-4">State-of-the-art centers to boost athlete performance across multiple sports disciplines.</p>
+                        <a href="#" class="text-accent font-semibold hover:text-white transition-colors inline-flex items-center">
+                            Read More →
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- News Card 3 -->
+                <div class="card reveal">
+                    <div class="news-image" style="background-image: url('https://images.unsplash.com/photo-1536922246289-88c42f957773?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-white">Community Sports Day Success</h3>
+                        <p class="text-gray-300 mb-4">Hundreds participate in nationwide sports initiative promoting healthy lifestyle.</p>
+                        <a href="#" class="text-accent font-semibold hover:text-white transition-colors inline-flex items-center">
+                            Read More →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medal Tally Highlight -->
+    <section class="py-20 section-bg-alt">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center brand-font text-gradient reveal">SEA Games Medal Tally</h2>
+            <div class="card p-8 max-w-4xl mx-auto border border-dark-border reveal">
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr class="border-b-2 border-accent">
+                                <th class="text-left py-4 px-6 font-bold text-accent text-lg">Country</th>
+                                <th class="text-center py-4 px-6 font-bold text-accent text-lg">🥇</th>
+                                <th class="text-center py-4 px-6 font-bold text-accent text-lg">🥈</th>
+                                <th class="text-center py-4 px-6 font-bold text-accent text-lg">🥉</th>
+                                <th class="text-center py-4 px-6 font-bold text-accent text-lg">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="highlight-malaysia">
+                                <td class="py-4 px-6 font-semibold">
+                                    <div class="flex items-center">
+                                        <span class="text-2xl mr-3">🇲🇾</span>
+                                        <span>Malaysia</span>
+                                    </div>
+                                </td>
+                                <td class="text-center py-4 font-bold text-accent">12</td>
+                                <td class="text-center py-4">8</td>
+                                <td class="text-center py-4">15</td>
+                                <td class="text-center py-4 font-bold text-accent text-xl">35</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6">
+                                    <div class="flex items-center">
+                                        <span class="text-2xl mr-3">🇹🇭</span>
+                                        <span>Thailand</span>
+                                    </div>
+                                </td>
+                                <td class="text-center py-4">10</td>
+                                <td class="text-center py-4">12</td>
+                                <td class="text-center py-4">9</td>
+                                <td class="text-center py-4 font-semibold">31</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6">
+                                    <div class="flex items-center">
+                                        <span class="text-2xl mr-3">🇮🇩</span>
+                                        <span>Indonesia</span>
+                                    </div>
+                                </td>
+                                <td class="text-center py-4">9</td>
+                                <td class="text-center py-4">7</td>
+                                <td class="text-center py-4">11</td>
+                                <td class="text-center py-4 font-semibold">27</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="text-center mt-8">
+                    <a href="sea-games-tracker.html" class="btn-primary px-8 py-3">View Full Tracker</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Highlights -->
+    <section class="py-20 section-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center brand-font text-gradient reveal">Community Highlights</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <div class="card p-6 reveal-left">
+                    <h3 class="text-2xl font-bold mb-6 text-accent">Upcoming Events</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4 p-4 rounded-lg border border-dark-border hover:border-accent/50 transition-colors">
+                            <div class="bg-secondary-2 text-white rounded-lg p-3 text-center min-w-16">
+                                <div class="font-bold">25</div>
+                                <div class="text-sm">JAN</div>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-white">Community Run 2025</h4>
+                                <p class="text-gray-300">Kuala Lumpur City Center</p>
+                                <span class="inline-block mt-2 category-badge category-events">Event</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 p-4 rounded-lg border border-dark-border hover:border-accent/50 transition-colors">
+                            <div class="bg-primary-1 text-white rounded-lg p-3 text-center min-w-16">
+                                <div class="font-bold">02</div>
+                                <div class="text-sm">FEB</div>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-white">Youth Basketball Tournament</h4>
+                                <p class="text-gray-300">National Sports Complex</p>
+                                <span class="inline-block mt-2 category-badge category-training">Training</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card p-6 reveal-right">
+                    <h3 class="text-2xl font-bold mb-6 text-accent">Recent Community Posts</h3>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-secondary-2 pl-4 py-3 rounded-r border border-dark-border">
+                            <h4 class="font-semibold text-white">Looking for badminton partners</h4>
+                            <p class="text-gray-300 text-sm">Posted by Amir • 2 hours ago</p>
+                            <span class="inline-block mt-1 category-badge category-social">Social</span>
+                        </div>
+                        <div class="border-l-4 border-primary-1 pl-4 py-3 rounded-r border border-dark-border">
+                            <h4 class="font-semibold text-white">Swimming coaching available</h4>
+                            <p class="text-gray-300 text-sm">Posted by Sarah • 5 hours ago</p>
+                            <span class="inline-block mt-1 category-badge category-training">Training</span>
+                        </div>
+                    </div>
+                    <a href="community-notice-board.html" class="w-full mt-6 bg-dark-border hover:bg-accent text-white py-3 rounded-lg font-semibold text-center block transition-colors">
+                        View All Posts
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-card border-t border-dark-border py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="reveal">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="assets/img/logo-alt.svg" alt="WERA Logo" class="h-10">
+                    </div>
+                    <p class="text-gray-300 font-light">The Heart of Malaysian Sports</p>
+                    <div class="flex space-x-3 mt-4">
+                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">f</span>
+                        </div>
+                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">t</span>
+                        </div>
+                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">in</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
+                        <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA Games</a></li>
+                        <li><a href="community-notice-board.html" class="hover:text-accent transition-colors font-light">Community</a></li>
+                    </ul>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-accent transition-colors font-light">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-accent transition-colors font-light">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-4 text-accent brand-font">Contact</h4>
+                    <ul class="space-y-2 text-gray-300 font-light">
+                        <li>Email: info@wera.com</li>
+                        <li>Phone: +603 1234 5678</li>
+                        <li>Kuala Lumpur, Malaysia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400">
+                <p class="font-light">&copy; 2025 WERA. All rights reserved. #THESTORYOFUS #CERITAKITA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
