@@ -1,0 +1,149 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ master, main ]
+  pull_request:
+    branches: [ master, main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [18.x, 20.x]
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Setup Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ matrix.node-version }}
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: |
+        npm install -g htmlhint
+        npm install -g stylelint
+        npm install -g eslint
+
+    - name: Lint HTML files
+      run: |
+        htmlhint **/*.html --ignore node_modules
+
+    - name: Lint CSS files
+      run: |
+        stylelint "assets/css/*.css" --config .stylelintrc.json || true
+
+    - name: Lint JavaScript files
+      run: |
+        eslint "assets/js/*.js" --config .eslintrc.json || true
+
+    - name: Check file sizes
+      run: |
+        echo "Checking file sizes..."
+        find . -name "*.html" -exec sh -c 'echo "HTML: $1 - $(wc -c < "$1") bytes"' _ {} \;
+        find . -name "*.css" -exec sh -c 'echo "CSS: $1 - $(wc -c < "$1") bytes"' _ {} \;
+        find . -name "*.js" -exec sh -c 'echo "JS: $1 - $(wc -c < "$1") bytes"' _ {} \;
+
+    - name: Validate HTML structure
+      run: |
+        for file in *.html; do
+          echo "Validating $file..."
+          if grep -q "<!DOCTYPE html>" "$file"; then
+            echo "✓ $file has valid DOCTYPE"
+          else
+            echo "✗ $file missing DOCTYPE"
+            exit 1
+          fi
+          
+          if grep -q "<meta charset=\"UTF-8\">" "$file"; then
+            echo "✓ $file has charset meta tag"
+          else
+            echo "✗ $file missing charset meta tag"
+            exit 1
+          fi
+          
+          if grep -q "viewport" "$file"; then
+            echo "✓ $file has viewport meta tag"
+          else
+            echo "✗ $file missing viewport meta tag"
+            exit 1
+          fi
+        done
+
+    - name: Check SEO optimization
+      run: |
+        echo "Checking SEO optimization..."
+        for file in *.html; do
+          echo "Checking SEO in $file..."
+          
+          if grep -q "<title>" "$file"; then
+            echo "✓ $file has title tag"
+          else
+            echo "✗ $file missing title tag"
+            exit 1
+          fi
+          
+          if grep -q "name=\"description\"" "$file"; then
+            echo "✓ $file has meta description"
+          else
+            echo "✗ $file missing meta description"
+            exit 1
+          fi
+          
+          if grep -q "property=\"og:title\"" "$file"; then
+            echo "✓ $file has Open Graph title"
+          else
+            echo "✗ $file missing Open Graph title"
+            exit 1
+          fi
+          
+          if grep -q "name=\"twitter:card\"" "$file"; then
+            echo "✓ $file has Twitter Card"
+          else
+            echo "✗ $file missing Twitter Card"
+            exit 1
+          fi
+        done
+
+    - name: Check mobile responsiveness
+      run: |
+        echo "Checking mobile responsiveness indicators..."
+        for file in *.html; do
+          echo "Checking mobile features in $file..."
+          
+          if grep -q "viewport" "$file"; then
+            echo "✓ $file has viewport meta tag"
+          else
+            echo "✗ $file missing viewport meta tag"
+            exit 1
+          fi
+          
+          if grep -q "toggleMobileMenu" "$file"; then
+            echo "✓ $file has mobile menu functionality"
+          else
+            echo "⚠ $file may not have mobile menu"
+          fi
+        done
+
+    - name: Check structured data
+      run: |
+        echo "Checking structured data..."
+        for file in *.html; do
+          if grep -q "application/ld+json" "$file"; then
+            echo "✓ $file has structured data"
+          else
+            echo "⚠ $file missing structured data"
+          fi
+        done
+
+    - name: Deploy to GitHub Pages
+      if: github.ref == 'refs/heads/master' && github.event_name == 'push'
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: .
