@@ -1,54 +1,7 @@
 // Mobile Menu Toggle
 function toggleMobileMenu() {
     const mobileMenu = document.getElementById('mobileMenu');
-    const menuButton = document.querySelector('[onclick="toggleMobileMenu()"]');
-    const isOpen = mobileMenu.classList.contains('active');
-    
-    // Toggle menu state
     mobileMenu.classList.toggle('active');
-    
-    // Update accessibility attributes
-    if (menuButton) {
-        menuButton.setAttribute('aria-expanded', !isOpen);
-    }
-    
-    // Prevent body scroll when menu is open
-    if (!isOpen) {
-        document.body.style.overflow = 'hidden';
-        // Focus trap for accessibility
-        mobileMenu.focus();
-    } else {
-        document.body.style.overflow = '';
-    }
-    
-    // Add touch-friendly gesture support
-    if ('ontouchstart' in window) {
-        mobileMenu.addEventListener('touchstart', handleTouchStart, { passive: true });
-        mobileMenu.addEventListener('touchmove', handleTouchMove, { passive: true });
-        mobileMenu.addEventListener('touchend', handleTouchEnd, { passive: true });
-    }
-}
-
-// Touch gesture handling for mobile menu
-let touchStartX = 0;
-let touchEndX = 0;
-
-function handleTouchStart(e) {
-    touchStartX = e.changedTouches[0].screenX;
-}
-
-function handleTouchMove(e) {
-    touchEndX = e.changedTouches[0].screenX;
-}
-
-function handleTouchEnd(e) {
-    const swipeDistance = touchStartX - touchEndX;
-    const mobileMenu = document.getElementById('mobileMenu');
-    
-    // Swipe right to close menu
-    if (swipeDistance < -50 && mobileMenu.classList.contains('active')) {
-        toggleMobileMenu();
-    }
 }
 
 // Countdown Timer for SEA Games

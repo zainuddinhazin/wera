@@ -267,51 +267,13 @@ body {
     
     .mobile-menu.active {
         display: block;
-        transform: translateX(0) !important;
-    }
-    
-    /* Touch-friendly interactions */
-    .touch-manipulation {
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-    }
-    
-    /* Improved mobile button sizes */
-    @media (max-width: 768px) {
-        button, .btn-primary, .btn-secondary {
-            min-height: 44px; /* iOS touch target minimum */
-            min-width: 44px;
-        }
-        
-        /* Better spacing for touch */
-        .nav-link {
-            padding: 12px 16px;
-            font-size: 16px;
-        }
-        
-        /* Improved mobile typography */
-        h1 { font-size: 2rem; }
-        h2 { font-size: 1.5rem; }
-        h3 { font-size: 1.25rem; }
-    }
-    
-    /* Small mobile devices */
-    @media (max-width: 480px) {
-        .container {
-            padding-left: 1rem;
-            padding-right: 1rem;
-        }
-        
-        /* Stack cards on small screens */
-        .grid-cols-2 {
-            grid-template-columns: 1fr;
-        }
-        
-        /* Better mobile hero */
-        .min-h-screen {
-            min-height: 100vh;
-            min-height: -webkit-fill-available;
-        }
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--dark-card);
+        z-index: 1000;
+        border-top: 1px solid var(--dark-border);
     }
 
     .countdown-box {

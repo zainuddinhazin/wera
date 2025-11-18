@@ -3,87 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Primary SEO Meta Tags -->
-    <title>WERA - The Heart of Malaysian Sports | Digital Sports Platform</title>
-    <meta name="description" content="WERA is Malaysia's premier digital sports platform connecting athletes, coaches, and sports enthusiasts. Track performance, join competitions, and discover sports opportunities.">
-    <meta name="keywords" content="WERA, Malaysian sports, digital sports platform, athlete tracking, sports competitions, Malaysia sports, sports management, athletic performance">
-    <meta name="author" content="WERA Malaysia">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <link rel="canonical" href="https://wera.com.my/">
-    
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:locale" content="en_MY">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="WERA - The Heart of Malaysian Sports">
-    <meta property="og:description" content="WERA is Malaysia's premier digital sports platform connecting athletes, coaches, and sports enthusiasts. Track performance, join competitions, and discover sports opportunities.">
-    <meta property="og:url" content="https://wera.com.my/">
-    <meta property="og:site_name" content="WERA Malaysia">
-    <meta property="og:image" content="https://wera.com.my/assets/images/wera-og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="WERA - Malaysian Sports Platform">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@WERA_Malaysia">
-    <meta name="twitter:creator" content="@WERA_Malaysia">
-    <meta name="twitter:title" content="WERA - The Heart of Malaysian Sports">
-    <meta name="twitter:description" content="WERA is Malaysia's premier digital sports platform connecting athletes, coaches, and sports enthusiasts.">
-    <meta name="twitter:image" content="https://wera.com.my/assets/images/wera-twitter-card.jpg">
-    
-    <!-- Additional SEO Tags -->
-    <meta name="theme-color" content="#FF6B35">
-    <meta name="msapplication-TileColor" content="#FF6B35">
-    <meta name="application-name" content="WERA">
-    <meta name="apple-mobile-web-app-title" content="WERA">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    
-    <!-- Favicon and App Icons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
-    <link rel="manifest" href="assets/manifest.json">
-    
-    <!-- Preconnect and DNS Prefetch -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="dns-prefetch" href="//cdn.tailwindcss.com">
-    
-    <!-- Stylesheets -->
+    <title>WERA - The Heart of Malaysian Sports</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/js/tailwind-config.js"></script>
-    
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "WERA Malaysia",
-        "url": "https://wera.com.my",
-        "logo": "https://wera.com.my/assets/images/wera-logo.png",
-        "description": "Malaysia's premier digital sports platform connecting athletes, coaches, and sports enthusiasts",
-        "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "MY",
-            "addressLocality": "Kuala Lumpur"
-        },
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+60-3-1234-5678",
-            "contactType": "customer service",
-            "availableLanguage": ["English", "Malay"]
-        },
-        "sameAs": [
-            "https://www.facebook.com/WERAMalaysia",
-            "https://twitter.com/WERA_Malaysia",
-            "https://www.instagram.com/wera_malaysia",
-            "https://www.linkedin.com/company/wera-malaysia"
-        ]
-    }
-    </script>
 </head>
 <body class="bg-dark-bg font-poppins">
     <!-- Header -->
@@ -105,39 +28,20 @@
                 </nav>
                 
                 <div class="flex items-center space-x-4">
-                    <button class="btn-secondary text-sm hidden sm:block">Login</button>
-                    <button class="md:hidden text-2xl p-2 rounded-lg hover:bg-white/10 transition-colors touch-manipulation" 
-                            onclick="toggleMobileMenu()" 
-                            aria-label="Toggle mobile menu"
-                            aria-expanded="false"
-                            aria-controls="mobileMenu">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
+                    <button class="btn-secondary text-sm">Login</button>
+                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
                 </div>
             </div>
             
             <!-- Mobile Menu -->
-            <div id="mobileMenu" class="mobile-menu md:hidden fixed inset-0 bg-dark-bg/95 backdrop-blur-lg z-40 transform -translate-x-full transition-transform duration-300 ease-in-out">
-                <div class="flex flex-col space-y-2 p-4 pt-20 h-full overflow-y-auto">
-                    <button onclick="toggleMobileMenu()" 
-                            class="absolute top-4 right-4 p-2 rounded-lg hover:bg-white/10 transition-colors"
-                            aria-label="Close mobile menu">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                        </svg>
-                    </button>
-                    <a href="index.html" class="nav-link active text-lg py-3 px-4 rounded-lg hover:bg-white/10 transition-colors">Home</a>
-                    <a href="news.html" class="nav-link text-lg py-3 px-4 rounded-lg hover:bg-white/10 transition-colors">News</a>
-                    <a href="sea-games-tracker.html" class="nav-link text-lg py-3 px-4 rounded-lg hover:bg-white/10 transition-colors">SEA Games</a>
-                    <a href="community-notice-board.html" class="nav-link text-lg py-3 px-4 rounded-lg hover:bg-white/10 transition-colors">Community</a>
-                    <a href="about.html" class="nav-link text-lg py-3 px-4 rounded-lg hover:bg-white/10 transition-colors">About</a>
-                    <a href="contact.html" class="nav-link text-lg py-3 px-4 rounded-lg hover:bg-white/10 transition-colors">Contact</a>
-                    <div class="mt-6 pt-6 border-t border-white/20">
-                        <button class="btn-secondary w-full text-lg py-3">Login</button>
-                        <button class="btn-primary w-full text-lg py-3 mt-3">Sign Up</button>
-                    </div>
+            <div id="mobileMenu" class="mobile-menu md:hidden">
+                <div class="flex flex-col space-y-2 py-4">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="news.html" class="nav-link">News</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
                 </div>
             </div>
         </div>
