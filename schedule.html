@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Schedule - WERA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+</head>
+
+<body class="bg-dark-bg font-poppins">
+    <!-- Header -->
+    <header class="header-bg text-white sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <img src="assets/img/logo-primary.png" alt="WERA Logo" class="h-12">
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex space-x-1">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link active">Schedule</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button class="btn-secondary text-sm">Login</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
+                <div class="flex flex-col space-y-2 py-4">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link active">Schedule</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-bg text-white py-20 relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-accent uppercase tracking-[0.35em] text-sm mb-4">#NEVERMISSAMATCH</p>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 brand-font text-gradient reveal">Live Sports Schedule
+                </h1>
+                <p class="text-xl text-gray-200 reveal">Plan your viewing parties and track upcoming events for
+                    Malaysia's top athletes across every sport.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="py-12 section-bg">
+        <div class="container mx-auto px-4">
+            <div class="card p-6 reveal">
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div>
+                        <label for="schedule-sport-filter" class="block text-sm font-medium text-gray-300 mb-1">Filter
+                            by Sport</label>
+                        <select id="schedule-sport-filter" class="select-dark w-full">
+                            <option value="all">All Sports</option>
+                            <option value="Athletics">Athletics</option>
+                            <option value="Badminton">Badminton</option>
+                            <option value="Swimming">Swimming</option>
+                            <option value="Weightlifting">Weightlifting</option>
+                            <option value="Football">Football</option>
+                            <option value="Diving">Diving</option>
+                            <option value="Archery">Archery</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="schedule-status-filter"
+                            class="block text-sm font-medium text-gray-300 mb-1">Status</label>
+                        <select id="schedule-status-filter" class="select-dark w-full">
+                            <option value="all">All</option>
+                            <option value="live">Live</option>
+                            <option value="upcoming">Upcoming</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="schedule-date-filter" class="block text-sm font-medium text-gray-300 mb-1">Date
+                            Range</label>
+                        <select id="schedule-date-filter" class="select-dark w-full">
+                            <option value="all">All Dates</option>
+                            <option value="today">Today</option>
+                            <option value="week">This Week</option>
+                            <option value="month">This Month</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="schedule-search" class="block text-sm font-medium text-gray-300 mb-1">Search
+                            Events</label>
+                        <input id="schedule-search" type="text" placeholder="Event, location, opponent..."
+                            class="input-dark w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Grid -->
+    <section class="pb-20 section-bg-alt">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between mb-8">
+                <div class="reveal">
+                    <p class="text-accent text-sm uppercase tracking-[0.3em]">Upcoming Events</p>
+                    <h2 class="text-3xl font-bold text-white brand-font">Never Miss the Next Big Moment</h2>
+                </div>
+                <div id="schedule-count" class="text-gray-400 text-sm">0 Events</div>
+            </div>
+            <div id="schedule-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-card border-t border-dark-border py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="reveal">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="assets/img/logo-alt.png" alt="WERA Logo" class="h-10">
+                    </div>
+                    <p class="text-gray-300 font-light">The Heart of Malaysian Sports</p>
+                    <div class="flex space-x-3 mt-4">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">f</span>
+                        </div>
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">t</span>
+                        </div>
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">in</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
+                        <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
+                        <li><a href="athletes.html" class="hover:text-accent transition-colors font-light">Athletes</a>
+                        </li>
+                        <li><a href="schedule.html" class="hover:text-accent transition-colors font-light">Schedule</a>
+                        </li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
+                                Conditions</a></li>
+                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
+                                Policy</a></li>
+                    </ul>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-4 text-accent brand-font">Contact</h4>
+                    <ul class="space-y-2 text-gray-300 font-light">
+                        <li>Email: info@wera.com</li>
+                        <li>Phone: +603 1234 5678</li>
+                        <li>Kuala Lumpur, Malaysia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400">
+                <p class="font-light">&copy; 2025 WERA. All rights reserved. #THESTORYOFUS #CERITAKITA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/schedule.js"></script>
+</body>
+
+</html>

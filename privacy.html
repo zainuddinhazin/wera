@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/js/tailwind-config.js"></script>
 </head>
+
 <body class="bg-dark-bg font-poppins">
     <!-- Header -->
     <header class="header-bg text-white sticky top-0 z-50">
@@ -18,29 +20,37 @@
                 </div>
 
                 <!-- Desktop Navigation -->
-                <nav class="hidden md:flex space-x-1">
+                <nav class="hidden lg:flex space-x-1">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link">About</a>
+                    <a href="terms.html" class="nav-link">Terms</a>
+                    <a href="privacy.html" class="nav-link active">Privacy</a>
                     <a href="contact.html" class="nav-link">Contact</a>
                 </nav>
 
                 <div class="flex items-center space-x-4">
                     <button class="btn-secondary text-sm">Login</button>
-                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
                 </div>
             </div>
 
             <!-- Mobile Menu -->
-            <div id="mobileMenu" class="mobile-menu md:hidden">
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
                 <div class="flex flex-col space-y-2 py-4">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link">About</a>
+                    <a href="terms.html" class="nav-link">Terms</a>
+                    <a href="privacy.html" class="nav-link active">Privacy</a>
                     <a href="contact.html" class="nav-link">Contact</a>
                 </div>
             </div>
@@ -66,10 +76,13 @@
                 <div class="bg-dark-card border border-dark-border rounded-lg p-8 mb-8 reveal">
                     <h2 class="text-2xl font-bold mb-4 text-white brand-font">Last Updated: January 15, 2024</h2>
                     <p class="text-gray-300 mb-6">
-                        WERA (Web-based Elite Sports Resource Application) is committed to protecting your personal information and respecting your privacy. This Privacy Policy outlines how we collect, use, store, and protect your data when you use our platform and services.
+                        WERA (Web-based Elite Sports Resource Application) is committed to protecting your personal
+                        information and respecting your privacy. This Privacy Policy outlines how we collect, use,
+                        store, and protect your data when you use our platform and services.
                     </p>
                     <p class="text-gray-300">
-                        By using WERA, you agree to the collection and use of information in accordance with this policy.
+                        By using WERA, you agree to the collection and use of information in accordance with this
+                        policy.
                     </p>
                 </div>
 
@@ -77,8 +90,10 @@
                 <div class="bg-dark-card border border-dark-border rounded-lg p-8 mb-8 reveal">
                     <h2 class="text-2xl font-bold mb-6 text-white brand-font">Table of Contents</h2>
                     <ul class="space-y-2 text-gray-300">
-                        <li><a href="#information" class="text-accent hover:underline">1. Information We Collect</a></li>
-                        <li><a href="#collection" class="text-accent hover:underline">2. How We Collect Information</a></li>
+                        <li><a href="#information" class="text-accent hover:underline">1. Information We Collect</a>
+                        </li>
+                        <li><a href="#collection" class="text-accent hover:underline">2. How We Collect Information</a>
+                        </li>
                         <li><a href="#usage" class="text-accent hover:underline">3. How We Use Your Information</a></li>
                         <li><a href="#sharing" class="text-accent hover:underline">4. Information Sharing</a></li>
                         <li><a href="#security" class="text-accent hover:underline">5. Data Security</a></li>
@@ -86,11 +101,15 @@
                         <li><a href="#rights" class="text-accent hover:underline">7. Your Rights</a></li>
                         <li><a href="#cookies" class="text-accent hover:underline">8. Cookies and Tracking</a></li>
                         <li><a href="#children" class="text-accent hover:underline">9. Children's Privacy</a></li>
-                        <li><a href="#international" class="text-accent hover:underline">10. International Data Transfers</a></li>
-                        <li><a href="#user-rights" class="text-accent hover:underline">11. Your Rights in Detail</a></li>
-                        <li><a href="#security-measures" class="text-accent hover:underline">12. Security Measures</a></li>
+                        <li><a href="#international" class="text-accent hover:underline">10. International Data
+                                Transfers</a></li>
+                        <li><a href="#user-rights" class="text-accent hover:underline">11. Your Rights in Detail</a>
+                        </li>
+                        <li><a href="#security-measures" class="text-accent hover:underline">12. Security Measures</a>
+                        </li>
                         <li><a href="#third-party" class="text-accent hover:underline">13. Third-Party Services</a></li>
-                        <li><a href="#changes" class="text-accent hover:underline">14. Changes to Privacy Policy</a></li>
+                        <li><a href="#changes" class="text-accent hover:underline">14. Changes to Privacy Policy</a>
+                        </li>
                         <li><a href="#contact" class="text-accent hover:underline">15. Contact Information</a></li>
                     </ul>
                 </div>
@@ -140,10 +159,14 @@
                             We collect information through various methods:
                         </p>
                         <ul class="list-disc list-inside text-gray-300 space-y-2 ml-4">
-                            <li><strong>Direct Collection:</strong> When you register, fill out forms, or provide information directly</li>
-                            <li><strong>Automated Collection:</strong> Through your use of our platform and services</li>
-                            <li><strong>Third-Party Sources:</strong> From sports organizations, coaches, or authorized partners</li>
-                            <li><strong>Cookies and Tracking:</strong> To analyze usage patterns and improve user experience</li>
+                            <li><strong>Direct Collection:</strong> When you register, fill out forms, or provide
+                                information directly</li>
+                            <li><strong>Automated Collection:</strong> Through your use of our platform and services
+                            </li>
+                            <li><strong>Third-Party Sources:</strong> From sports organizations, coaches, or authorized
+                                partners</li>
+                            <li><strong>Cookies and Tracking:</strong> To analyze usage patterns and improve user
+                                experience</li>
                         </ul>
                     </div>
 
@@ -154,10 +177,13 @@
                         </p>
                         <ul class="list-disc list-inside text-gray-300 space-y-2 ml-4">
                             <li><strong>Service Provision:</strong> To provide, maintain, and improve our services</li>
-                            <li><strong>Communication:</strong> To send updates, notifications, and support messages</li>
+                            <li><strong>Communication:</strong> To send updates, notifications, and support messages
+                            </li>
                             <li><strong>Analytics:</strong> To analyze usage patterns and optimize our platform</li>
-                            <li><strong>Safety:</strong> To ensure platform security and prevent fraudulent activities</li>
-                            <li><strong>Legal Compliance:</strong> To comply with legal obligations and protect our rights</li>
+                            <li><strong>Safety:</strong> To ensure platform security and prevent fraudulent activities
+                            </li>
+                            <li><strong>Legal Compliance:</strong> To comply with legal obligations and protect our
+                                rights</li>
                             <li><strong>Research:</strong> To conduct research and develop new features</li>
                         </ul>
                     </div>
@@ -179,7 +205,8 @@
                         </ul>
                         <h4 class="text-lg font-semibold mb-3 text-accent">Service Providers</h4>
                         <p class="text-gray-300 mb-4">
-                            We may share information with trusted third-party service providers who assist us in operating our platform, such as:
+                            We may share information with trusted third-party service providers who assist us in
+                            operating our platform, such as:
                         </p>
                         <ul class="list-disc list-inside text-gray-300 space-y-2 ml-4 mb-4">
                             <li>Cloud hosting providers</li>
@@ -189,7 +216,8 @@
                         </ul>
                         <h4 class="text-lg font-semibold mb-3 text-accent">Legal Requirements</h4>
                         <p class="text-gray-300">
-                            We may disclose your information when required by law, court order, or to protect our rights, property, or safety.
+                            We may disclose your information when required by law, court order, or to protect our
+                            rights, property, or safety.
                         </p>
                     </div>
 
@@ -207,7 +235,8 @@
                             <li>Incident response procedures</li>
                         </ul>
                         <p class="text-gray-300 mt-4">
-                            However, no method of transmission over the internet or method of electronic storage is 100% secure.
+                            However, no method of transmission over the internet or method of electronic storage is 100%
+                            secure.
                         </p>
                     </div>
 
@@ -223,7 +252,8 @@
                             <li>Maintain security and prevent fraud</li>
                         </ul>
                         <p class="text-gray-300">
-                            When your information is no longer needed, we securely delete or anonymize it in accordance with applicable laws.
+                            When your information is no longer needed, we securely delete or anonymize it in accordance
+                            with applicable laws.
                         </p>
                     </div>
 
@@ -241,7 +271,8 @@
                             <li><strong>Objection:</strong> Object to certain uses of your information</li>
                         </ul>
                         <p class="text-gray-300 mt-4">
-                            To exercise these rights, please contact us using the information provided at the end of this policy.
+                            To exercise these rights, please contact us using the information provided at the end of
+                            this policy.
                         </p>
                     </div>
 
@@ -257,14 +288,16 @@
                             <li>Provide security features</li>
                         </ul>
                         <p class="text-gray-300">
-                            You can control cookies through your browser settings. However, disabling cookies may affect some features of our service.
+                            You can control cookies through your browser settings. However, disabling cookies may affect
+                            some features of our service.
                         </p>
                     </div>
 
                     <div id="children" class="bg-dark-card border border-dark-border rounded-lg p-8 reveal">
                         <h3 class="text-xl font-bold mb-4 text-white brand-font">9. Children's Privacy</h3>
                         <p class="text-gray-300 mb-4">
-                            Our service is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13.
+                            Our service is not intended for children under 13 years of age. We do not knowingly collect
+                            personal information from children under 13.
                         </p>
                         <p class="text-gray-300 mb-4">
                             For users between 13-18 years old:
@@ -279,7 +312,8 @@
                     <div id="international" class="bg-dark-card border border-dark-border rounded-lg p-8 reveal">
                         <h3 class="text-xl font-bold mb-4 text-white brand-font">10. International Data Transfers</h3>
                         <p class="text-gray-300 mb-4">
-                            Your information may be transferred to and processed in countries other than Malaysia. We ensure appropriate safeguards are in place, including:
+                            Your information may be transferred to and processed in countries other than Malaysia. We
+                            ensure appropriate safeguards are in place, including:
                         </p>
                         <ul class="list-disc list-inside text-gray-300 space-y-2 ml-4">
                             <li>Standard contractual clauses with service providers</li>
@@ -299,19 +333,22 @@
                             <li>Displaying prominent notices in our application</li>
                         </ul>
                         <p class="text-gray-300">
-                            Your continued use of our services after any changes constitutes acceptance of the updated policy.
+                            Your continued use of our services after any changes constitutes acceptance of the updated
+                            policy.
                         </p>
                     </div>
 
                     <div id="contact" class="bg-dark-card border border-dark-border rounded-lg p-8 reveal">
                         <h3 class="text-xl font-bold mb-4 text-white brand-font">12. Contact Information</h3>
                         <p class="text-gray-300 mb-4">
-                            If you have any questions about this Privacy Policy or wish to exercise your rights, please contact us:
+                            If you have any questions about this Privacy Policy or wish to exercise your rights, please
+                            contact us:
                         </p>
                         <div class="text-gray-300 space-y-2">
                             <p><strong>Email:</strong> privacy@wera.com.my</p>
                             <p><strong>Phone:</strong> +60 3-1234-5678</p>
-                            <p><strong>Address:</strong> Level 15, Menara KLK, Jalan Tun Razak, 50400 Kuala Lumpur, Malaysia</p>
+                            <p><strong>Address:</strong> Level 15, Menara KLK, Jalan Tun Razak, 50400 Kuala Lumpur,
+                                Malaysia</p>
                         </div>
                         <p class="text-gray-300 mt-4">
                             We will respond to your inquiry within 30 days of receipt.
@@ -321,19 +358,27 @@
                     <div id="user-rights" class="bg-dark-card border border-dark-border rounded-lg p-8 reveal">
                         <h3 class="text-xl font-bold mb-4 text-white brand-font">11. Your Rights in Detail</h3>
                         <p class="text-gray-300 mb-4">
-                            Under Malaysian data protection law, you have the following rights regarding your personal information:
+                            Under Malaysian data protection law, you have the following rights regarding your personal
+                            information:
                         </p>
                         <ul class="list-disc list-inside text-gray-300 space-y-2 ml-4">
                             <li><strong>Access Right:</strong> Request a copy of your personal information we hold</li>
-                            <li><strong>Correction Right:</strong> Request correction of inaccurate or incomplete data</li>
-                            <li><strong>Withdrawal Right:</strong> Withdraw consent for processing where consent is the legal basis</li>
-                            <li><strong>Restriction Right:</strong> Request restriction of processing in certain circumstances</li>
-                            <li><strong>Portability Right:</strong> Request transfer of your data to another service provider</li>
-                            <li><strong>Objection Right:</strong> Object to processing based on legitimate interests</li>
-                            <li><strong>Erasure Right:</strong> Request deletion of your personal information in specific circumstances</li>
+                            <li><strong>Correction Right:</strong> Request correction of inaccurate or incomplete data
+                            </li>
+                            <li><strong>Withdrawal Right:</strong> Withdraw consent for processing where consent is the
+                                legal basis</li>
+                            <li><strong>Restriction Right:</strong> Request restriction of processing in certain
+                                circumstances</li>
+                            <li><strong>Portability Right:</strong> Request transfer of your data to another service
+                                provider</li>
+                            <li><strong>Objection Right:</strong> Object to processing based on legitimate interests
+                            </li>
+                            <li><strong>Erasure Right:</strong> Request deletion of your personal information in
+                                specific circumstances</li>
                         </ul>
                         <p class="text-gray-300 mt-4">
-                            To exercise these rights, please contact our Data Protection Officer at dpo@wera.com.my. We will respond to your request within 30 days.
+                            To exercise these rights, please contact our Data Protection Officer at dpo@wera.com.my. We
+                            will respond to your request within 30 days.
                         </p>
                     </div>
 
@@ -353,7 +398,8 @@
                             <li>Regular backups with disaster recovery procedures</li>
                         </ul>
                         <p class="text-gray-300 mt-4">
-                            Despite our best efforts, no method of transmission over the internet is 100% secure. We cannot guarantee absolute security but continuously work to improve our protection measures.
+                            Despite our best efforts, no method of transmission over the internet is 100% secure. We
+                            cannot guarantee absolute security but continuously work to improve our protection measures.
                         </p>
                     </div>
 
@@ -371,7 +417,8 @@
                             <li><strong>Marketing Platforms:</strong> Mailchimp for newsletters</li>
                         </ul>
                         <p class="text-gray-300 mt-4">
-                            All third-party providers are carefully vetted and contractually obligated to protect your data in accordance with applicable privacy laws.
+                            All third-party providers are carefully vetted and contractually obligated to protect your
+                            data in accordance with applicable privacy laws.
                         </p>
                     </div>
 
@@ -386,23 +433,27 @@
                             <li>Displaying prominent notices in our application</li>
                         </ul>
                         <p class="text-gray-300">
-                            Your continued use of our services after any changes constitutes acceptance of the updated policy.
+                            Your continued use of our services after any changes constitutes acceptance of the updated
+                            policy.
                         </p>
                     </div>
 
                     <div id="contact" class="bg-dark-card border border-dark-border rounded-lg p-8 reveal">
                         <h3 class="text-xl font-bold mb-4 text-white brand-font">15. Contact Information</h3>
                         <p class="text-gray-300 mb-4">
-                            If you have any questions about this Privacy Policy or wish to exercise your rights, please contact us:
+                            If you have any questions about this Privacy Policy or wish to exercise your rights, please
+                            contact us:
                         </p>
                         <div class="text-gray-300 space-y-2">
                             <p><strong>Data Protection Officer:</strong> dpo@wera.com.my</p>
                             <p><strong>General Inquiries:</strong> privacy@wera.com.my</p>
                             <p><strong>Phone:</strong> +60 3-1234-5678</p>
-                            <p><strong>Address:</strong> Level 15, Menara KLK, Jalan Tun Razak, 50400 Kuala Lumpur, Malaysia</p>
+                            <p><strong>Address:</strong> Level 15, Menara KLK, Jalan Tun Razak, 50400 Kuala Lumpur,
+                                Malaysia</p>
                         </div>
                         <p class="text-gray-300 mt-4">
-                            We will respond to your inquiry within 30 days of receipt. For urgent privacy concerns, please mark your email as "URGENT - Privacy Matter".
+                            We will respond to your inquiry within 30 days of receipt. For urgent privacy concerns,
+                            please mark your email as "URGENT - Privacy Matter".
                         </p>
                     </div>
                 </div>
@@ -420,19 +471,22 @@
                         Empowering Malaysian sports through innovative technology and community engagement.
                     </p>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
                     <ul class="space-y-2 text-gray-300">
                         <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
                         <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
-                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA Games</a></li>
-                        <li><a href="community-notice-board.html" class="hover:text-accent transition-colors font-light">Community</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="community-notice-board.html"
+                                class="hover:text-accent transition-colors font-light">Community</a></li>
                         <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
-                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
                     <ul class="space-y-2 text-gray-400 text-sm">
@@ -440,7 +494,7 @@
                         <li><a href="privacy.html" class="hover:text-accent transition-colors">Privacy Policy</a></li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold mb-4 text-accent brand-font">Connect</h4>
                     <ul class="space-y-2 text-gray-400 text-sm">
@@ -451,7 +505,7 @@
                     </ul>
                 </div>
             </div>
-            
+
             <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400 text-sm">
                 <p>&copy; 2024 WERA & Sportswork. All rights reserved.</p>
             </div>
@@ -460,4 +514,5 @@
 
     <script src="assets/js/script.js"></script>
 </body>
+
 </html>

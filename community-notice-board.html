@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/js/tailwind-config.js"></script>
 </head>
+
 <body class="bg-dark-bg font-poppins">
     <!-- Header -->
     <header class="header-bg text-white sticky top-0 z-50">
@@ -16,28 +18,32 @@
                 <div class="flex items-center space-x-3">
                     <img src="assets/img/logo-primary.png" alt="WERA Logo" class="h-12">
                 </div>
-                
+
                 <!-- Desktop Navigation -->
-                <nav class="hidden md:flex space-x-1">
+                <nav class="hidden lg:flex space-x-1">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link active">Community</a>
                     <a href="about.html" class="nav-link">About</a>
                     <a href="contact.html" class="nav-link">Contact</a>
                 </nav>
-                
+
                 <div class="flex items-center space-x-4">
                     <button class="btn-secondary text-sm">Login</button>
-                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
                 </div>
             </div>
-            
+
             <!-- Mobile Menu -->
-            <div id="mobileMenu" class="mobile-menu md:hidden">
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
                 <div class="flex flex-col space-y-2 py-4">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link active">Community</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -51,7 +57,8 @@
     <section class="hero-bg text-white relative overflow-hidden py-20">
         <div class="container mx-auto px-4">
             <div class="max-w-4xl mx-auto text-center">
-                <h1 class="brand-font text-4xl md:text-6xl font-bold mb-6 text-gradient reveal">Community Notice Board</h1>
+                <h1 class="brand-font text-4xl md:text-6xl font-bold mb-6 text-gradient reveal">Community Notice Board
+                </h1>
                 <p class="text-xl opacity-90 reveal">Connect, share, and engage with the Malaysian sports community</p>
             </div>
         </div>
@@ -66,7 +73,8 @@
                     <!-- Create Post Card -->
                     <div class="card p-6 mb-6 reveal-left">
                         <h3 class="text-xl font-bold mb-4 text-accent">Create a Post</h3>
-                        <p class="text-gray-300 mb-4 text-sm">Share your sports events, training sessions, or connect with other enthusiasts</p>
+                        <p class="text-gray-300 mb-4 text-sm">Share your sports events, training sessions, or connect
+                            with other enthusiasts</p>
                         <button class="w-full btn-primary py-3">Create New Post</button>
                         <p class="text-gray-500 text-sm mt-2 text-center">Login required to post</p>
                     </div>
@@ -76,37 +84,43 @@
                         <h3 class="text-xl font-bold mb-4 text-accent">Categories</h3>
                         <ul class="space-y-2">
                             <li>
-                                <a href="#" class="flex justify-between items-center py-2 px-3 rounded-lg bg-primary-1 text-white transition-colors">
+                                <a href="#"
+                                    class="flex justify-between items-center py-2 px-3 rounded-lg bg-primary-1 text-white transition-colors">
                                     <span class="font-medium">All Posts</span>
                                     <span class="bg-white text-primary-1 text-xs px-2 py-1 rounded-full">89</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
+                                <a href="#"
+                                    class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
                                     <span>Events</span>
                                     <span class="bg-dark-border text-gray-300 text-xs px-2 py-1 rounded-full">24</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
+                                <a href="#"
+                                    class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
                                     <span>Training</span>
                                     <span class="bg-dark-border text-gray-300 text-xs px-2 py-1 rounded-full">18</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
+                                <a href="#"
+                                    class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
                                     <span>Clubs</span>
                                     <span class="bg-dark-border text-gray-300 text-xs px-2 py-1 rounded-full">12</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
+                                <a href="#"
+                                    class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
                                     <span>Competitions</span>
                                     <span class="bg-dark-border text-gray-300 text-xs px-2 py-1 rounded-full">15</span>
                                 </a>
                             </li>
                             <li>
-                                <a href="#" class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
+                                <a href="#"
+                                    class="flex justify-between items-center py-2 px-3 rounded-lg hover:bg-white/5 transition-colors">
                                     <span>Social</span>
                                     <span class="bg-dark-border text-gray-300 text-xs px-2 py-1 rounded-full">32</span>
                                 </a>
@@ -118,201 +132,212 @@
                     <div class="card p-6 reveal-left">
                         <h3 class="text-xl font-bold mb-4 text-accent">Popular Tags</h3>
                         <div class="flex flex-wrap gap-2">
-                            <span class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Badminton</span>
-                            <span class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Football</span>
-                            <span class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Basketball</span>
-                            <span class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Running</span>
-                            <span class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Swimming</span>
-                            <span class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Training</span>
+                            <span
+                                class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Badminton</span>
+                            <span
+                                class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Football</span>
+                            <span
+                                class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Basketball</span>
+                            <span
+                                class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Running</span>
+                            <span
+                                class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Swimming</span>
+                            <span
+                                class="bg-dark-border text-gray-300 px-3 py-1 rounded-full text-sm hover:bg-accent hover:text-dark-bg transition-colors cursor-pointer">#Training</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Posts Feed -->
-				<div class="lg:w-3/4">
-					<!-- Filters -->
-					<div class="card p-6 mb-6 reveal-right">
-						<div class="flex flex-wrap gap-4 items-center">
-							<div class="flex-1 min-w-[200px]">
-								<input type="text" placeholder="Search posts..." class="input-dark">
-							</div>
-							<div>
-								<select class="select-dark">
-									<option>Newest First</option>
-									<option>Most Popular</option>
-									<option>Oldest First</option>
-								</select>
-							</div>
-						</div>
-					</div>
+                <div class="lg:w-3/4">
+                    <!-- Filters -->
+                    <div class="card p-6 mb-6 reveal-right">
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <div class="flex-1 min-w-[200px]">
+                                <input type="text" placeholder="Search posts..." class="input-dark">
+                            </div>
+                            <div>
+                                <select class="select-dark">
+                                    <option>Newest First</option>
+                                    <option>Most Popular</option>
+                                    <option>Oldest First</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
 
-					<!-- Post 1 -->
-					<div class="post-card reveal">
-						<div class="post-header">
-							<div class="post-header-content">
-								<h3 class="post-title">Weekly Badminton Session</h3>
-								<div class="post-meta">
-									<span class="category-badge category-events">Events</span>
-									<span class="text-gray-400 text-sm">Posted by Amir • 2 hours ago</span>
-								</div>
-							</div>
-							<div class="post-emoji">🏸</div>
-						</div>
-						
-						<div class="post-content">
-							Looking for intermediate players for our weekly badminton session every Saturday morning at Sports Complex. All skill levels welcome, but we play at a moderate pace. Bring your own racket, shuttlecocks provided.
-						</div>
-						
-						<div class="post-details">
-							<div class="post-detail-item">
-								<span>👥</span>
-								<span>8-12 players</span>
-							</div>
-							<div class="post-detail-item">
-								<span>📅</span>
-								<span>Every Saturday, 9:00 AM</span>
-							</div>
-							<div class="post-detail-item">
-								<span>📍</span>
-								<span>Sports Complex, KL</span>
-							</div>
-						</div>
-						
-						<div class="post-actions">
-							<div class="post-buttons">
-								<button class="action-button">
-									<span>👍</span>
-									<span>12</span>
-								</button>
-								<button class="action-button">
-									<span>💬</span>
-									<span>5</span>
-								</button>
-								<button class="action-button">
-									<span>🔗</span>
-									<span>Share</span>
-								</button>
-							</div>
-							<button class="primary-action">
-								Join Event
-							</button>
-						</div>
-					</div>
+                    <!-- Post 1 -->
+                    <div class="post-card reveal">
+                        <div class="post-header">
+                            <div class="post-header-content">
+                                <h3 class="post-title">Weekly Badminton Session</h3>
+                                <div class="post-meta">
+                                    <span class="category-badge category-events">Events</span>
+                                    <span class="text-gray-400 text-sm">Posted by Amir • 2 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="post-emoji">🏸</div>
+                        </div>
 
-					<!-- Post 2 -->
-					<div class="post-card reveal">
-						<div class="post-header">
-							<div class="post-header-content">
-								<h3 class="post-title">Swimming Coach Available</h3>
-								<div class="post-meta">
-									<span class="category-badge category-training">Training</span>
-									<span class="text-gray-400 text-sm">Posted by Sarah • 5 hours ago</span>
-								</div>
-							</div>
-							<div class="post-emoji">🏊‍♀️</div>
-						</div>
-						
-						<div class="post-content">
-							Certified swimming coach with 8 years experience available for private lessons. Specializing in beginner to intermediate levels. First trial session is free!
-						</div>
-						
-						<div class="post-details">
-							<div class="post-detail-item">
-								<span>💰</span>
-								<span>RM 80/session</span>
-							</div>
-							<div class="post-detail-item">
-								<span>⏰</span>
-								<span>1 hour sessions</span>
-							</div>
-							<div class="post-detail-item">
-								<span>📍</span>
-								<span>Various locations in KL</span>
-							</div>
-						</div>
-						
-						<div class="post-actions">
-							<div class="post-buttons">
-								<button class="action-button">
-									<span>👍</span>
-									<span>24</span>
-								</button>
-								<button class="action-button">
-									<span>💬</span>
-									<span>8</span>
-								</button>
-								<button class="action-button">
-									<span>🔗</span>
-									<span>Share</span>
-								</button>
-							</div>
-							<button class="primary-action">
-								Contact Coach
-							</button>
-						</div>
-					</div>
+                        <div class="post-content">
+                            Looking for intermediate players for our weekly badminton session every Saturday morning at
+                            Sports Complex. All skill levels welcome, but we play at a moderate pace. Bring your own
+                            racket, shuttlecocks provided.
+                        </div>
 
-					<!-- Post 3 -->
-					<div class="post-card reveal">
-						<div class="post-header">
-							<div class="post-header-content">
-								<h3 class="post-title">Community Run This Sunday</h3>
-								<div class="post-meta">
-									<span class="category-badge category-social">Social</span>
-									<span class="text-gray-400 text-sm">Posted by Community Team • 1 day ago</span>
-								</div>
-							</div>
-							<div class="post-emoji">🏃‍♂️</div>
-						</div>
-						
-						<div class="post-content">
-							Join us for our monthly community run around Taman Tasik Titiwangsa! 5km and 10km routes available. All paces welcome. Water stations provided. Free participation!
-						</div>
-						
-						<div class="post-details">
-							<div class="post-detail-item">
-								<span>📅</span>
-								<span>Sunday, 7:00 AM</span>
-							</div>
-							<div class="post-detail-item">
-								<span>📍</span>
-								<span>Taman Tasik Titiwangsa</span>
-							</div>
-							<div class="post-detail-item">
-								<span>🎯</span>
-								<span>5km & 10km routes</span>
-							</div>
-						</div>
-						
-						<div class="post-actions">
-							<div class="post-buttons">
-								<button class="action-button">
-									<span>👍</span>
-									<span>45</span>
-								</button>
-								<button class="action-button">
-									<span>💬</span>
-									<span>15</span>
-								</button>
-								<button class="action-button">
-									<span>🔗</span>
-									<span>Share</span>
-								</button>
-							</div>
-							<span class="attendance-badge">42 attending</span>
-							<button class="primary-action">
-								I'm Going
-							</button>
-						</div>
-					</div>
+                        <div class="post-details">
+                            <div class="post-detail-item">
+                                <span>👥</span>
+                                <span>8-12 players</span>
+                            </div>
+                            <div class="post-detail-item">
+                                <span>📅</span>
+                                <span>Every Saturday, 9:00 AM</span>
+                            </div>
+                            <div class="post-detail-item">
+                                <span>📍</span>
+                                <span>Sports Complex, KL</span>
+                            </div>
+                        </div>
 
-					<!-- Load More -->
-					<div class="text-center mt-6">
-						<button class="bg-dark-border hover:bg-accent text-white px-6 py-3 rounded-lg font-semibold transition-colors">
-							Load More Posts
-						</button>
-					</div>
-				</div>
+                        <div class="post-actions">
+                            <div class="post-buttons">
+                                <button class="action-button">
+                                    <span>👍</span>
+                                    <span>12</span>
+                                </button>
+                                <button class="action-button">
+                                    <span>💬</span>
+                                    <span>5</span>
+                                </button>
+                                <button class="action-button">
+                                    <span>🔗</span>
+                                    <span>Share</span>
+                                </button>
+                            </div>
+                            <button class="primary-action">
+                                Join Event
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="post-card reveal">
+                        <div class="post-header">
+                            <div class="post-header-content">
+                                <h3 class="post-title">Swimming Coach Available</h3>
+                                <div class="post-meta">
+                                    <span class="category-badge category-training">Training</span>
+                                    <span class="text-gray-400 text-sm">Posted by Sarah • 5 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="post-emoji">🏊‍♀️</div>
+                        </div>
+
+                        <div class="post-content">
+                            Certified swimming coach with 8 years experience available for private lessons. Specializing
+                            in beginner to intermediate levels. First trial session is free!
+                        </div>
+
+                        <div class="post-details">
+                            <div class="post-detail-item">
+                                <span>💰</span>
+                                <span>RM 80/session</span>
+                            </div>
+                            <div class="post-detail-item">
+                                <span>⏰</span>
+                                <span>1 hour sessions</span>
+                            </div>
+                            <div class="post-detail-item">
+                                <span>📍</span>
+                                <span>Various locations in KL</span>
+                            </div>
+                        </div>
+
+                        <div class="post-actions">
+                            <div class="post-buttons">
+                                <button class="action-button">
+                                    <span>👍</span>
+                                    <span>24</span>
+                                </button>
+                                <button class="action-button">
+                                    <span>💬</span>
+                                    <span>8</span>
+                                </button>
+                                <button class="action-button">
+                                    <span>🔗</span>
+                                    <span>Share</span>
+                                </button>
+                            </div>
+                            <button class="primary-action">
+                                Contact Coach
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Post 3 -->
+                    <div class="post-card reveal">
+                        <div class="post-header">
+                            <div class="post-header-content">
+                                <h3 class="post-title">Community Run This Sunday</h3>
+                                <div class="post-meta">
+                                    <span class="category-badge category-social">Social</span>
+                                    <span class="text-gray-400 text-sm">Posted by Community Team • 1 day ago</span>
+                                </div>
+                            </div>
+                            <div class="post-emoji">🏃‍♂️</div>
+                        </div>
+
+                        <div class="post-content">
+                            Join us for our monthly community run around Taman Tasik Titiwangsa! 5km and 10km routes
+                            available. All paces welcome. Water stations provided. Free participation!
+                        </div>
+
+                        <div class="post-details">
+                            <div class="post-detail-item">
+                                <span>📅</span>
+                                <span>Sunday, 7:00 AM</span>
+                            </div>
+                            <div class="post-detail-item">
+                                <span>📍</span>
+                                <span>Taman Tasik Titiwangsa</span>
+                            </div>
+                            <div class="post-detail-item">
+                                <span>🎯</span>
+                                <span>5km & 10km routes</span>
+                            </div>
+                        </div>
+
+                        <div class="post-actions">
+                            <div class="post-buttons">
+                                <button class="action-button">
+                                    <span>👍</span>
+                                    <span>45</span>
+                                </button>
+                                <button class="action-button">
+                                    <span>💬</span>
+                                    <span>15</span>
+                                </button>
+                                <button class="action-button">
+                                    <span>🔗</span>
+                                    <span>Share</span>
+                                </button>
+                            </div>
+                            <span class="attendance-badge">42 attending</span>
+                            <button class="primary-action">
+                                I'm Going
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Load More -->
+                    <div class="text-center mt-6">
+                        <button
+                            class="bg-dark-border hover:bg-accent text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                            Load More Posts
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -327,13 +352,16 @@
                     </div>
                     <p class="text-gray-300 font-light">The Heart of Malaysian Sports</p>
                     <div class="flex space-x-3 mt-4">
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">f</span>
                         </div>
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">t</span>
                         </div>
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">in</span>
                         </div>
                     </div>
@@ -343,17 +371,22 @@
                     <ul class="space-y-2 text-gray-300">
                         <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
                         <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
-                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA Games</a></li>
-                        <li><a href="community-notice-board.html" class="hover:text-accent transition-colors font-light">Community</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="community-notice-board.html"
+                                class="hover:text-accent transition-colors font-light">Community</a></li>
                         <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
-                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
                     </ul>
                 </div>
                 <div class="reveal">
                     <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
                     <ul class="space-y-2 text-gray-300">
-                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms & Conditions</a></li>
-                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
+                                Conditions</a></li>
+                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
+                                Policy</a></li>
                     </ul>
                 </div>
                 <div class="reveal">
@@ -373,4 +406,5 @@
 
     <script src="assets/js/script.js"></script>
 </body>
+
 </html>

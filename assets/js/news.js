@@ -408,23 +408,21 @@ function updateFilteredArticles() {
 
 // Initialize scroll animations for news page
 document.addEventListener('DOMContentLoaded', function() {
-    // Initialize scroll animations
     initScrollAnimations();
-    
-    // Initialize pagination
     initializePagination();
-    
-    // Close modal on escape key
+
     document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape') {
             closeArticle();
         }
     });
-    
-    // Close modal on background click
-    document.getElementById('article-modal').addEventListener('click', function(e) {
-        if (e.target === this) {
-            closeArticle();
-        }
-    });
+
+    const articleModal = document.getElementById('article-modal');
+    if (articleModal) {
+        articleModal.addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeArticle();
+            }
+        });
+    }
 });

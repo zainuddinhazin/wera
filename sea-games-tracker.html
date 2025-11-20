@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/js/tailwind-config.js"></script>
 </head>
+
 <body class="bg-dark-bg font-poppins">
     <!-- Header -->
     <header class="header-bg text-white sticky top-0 z-50">
@@ -16,28 +18,32 @@
                 <div class="flex items-center space-x-3">
                     <img src="assets/img/logo-primary.png" alt="WERA Logo" class="h-12">
                 </div>
-                
+
                 <!-- Desktop Navigation -->
-                <nav class="hidden md:flex space-x-1">
+                <nav class="hidden lg:flex space-x-1">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link active">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link">About</a>
                     <a href="contact.html" class="nav-link">Contact</a>
                 </nav>
-                
+
                 <div class="flex items-center space-x-4">
                     <button class="btn-secondary text-sm">Login</button>
-                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
                 </div>
             </div>
-            
+
             <!-- Mobile Menu -->
-            <div id="mobileMenu" class="mobile-menu md:hidden">
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
                 <div class="flex flex-col space-y-2 py-4">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link active">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -51,7 +57,8 @@
     <section class="hero-bg text-white relative overflow-hidden py-20">
         <div class="container mx-auto px-4">
             <div class="max-w-4xl mx-auto text-center">
-                <h1 class="brand-font text-4xl md:text-6xl font-bold mb-6 text-gradient reveal">SEA Games 2025 Tracker</h1>
+                <h1 class="brand-font text-4xl md:text-6xl font-bold mb-6 text-gradient reveal">SEA Games 2025 Tracker
+                </h1>
                 <p class="text-xl opacity-90 reveal">Follow Malaysian athletes on their journey to glory</p>
             </div>
         </div>
@@ -61,10 +68,12 @@
     <section class="bg-dark-card border-b border-dark-border">
         <div class="container mx-auto px-4">
             <div class="flex overflow-x-auto">
-                <a href="#medal-tally" class="px-6 py-4 border-b-2 border-accent text-accent font-semibold whitespace-nowrap brand-font">Medal Tally</a>
-                <a href="#athletes" class="px-6 py-4 border-b-2 border-transparent text-gray-400 hover:text-accent whitespace-nowrap brand-font">Malaysian Athletes</a>
-                <a href="#schedule" class="px-6 py-4 border-b-2 border-transparent text-gray-400 hover:text-accent whitespace-nowrap brand-font">Event Schedule</a>
-                <a href="#news" class="px-6 py-4 border-b-2 border-transparent text-gray-400 hover:text-accent whitespace-nowrap brand-font">SEA Games News</a>
+                <a href="#medal-tally"
+                    class="px-6 py-4 border-b-2 border-accent text-accent font-semibold whitespace-nowrap brand-font">Medal
+                    Tally</a>
+                <a href="#news"
+                    class="px-6 py-4 border-b-2 border-transparent text-gray-400 hover:text-accent whitespace-nowrap brand-font">SEA
+                    Games News</a>
             </div>
         </div>
     </section>
@@ -73,36 +82,7 @@
     <section class="py-8 section-bg">
         <div class="container mx-auto px-4">
             <!-- Filters -->
-            <div class="card p-6 mb-8 reveal">
-				<div class="flex flex-wrap gap-4 items-center">
-					<div>
-						<label class="block text-sm font-medium text-gray-300 mb-1">Filter by Sport</label>
-						<select class="select-dark w-48">
-							<option>All Sports</option>
-							<option>Athletics</option>
-							<option>Swimming</option>
-							<option>Badminton</option>
-							<option>Weightlifting</option>
-							<option>Football</option>
-						</select>
-					</div>
-					<div>
-						<label class="block text-sm font-medium text-gray-300 mb-1">Filter by Country</label>
-						<select class="select-dark w-48">
-							<option>All Countries</option>
-							<option>Malaysia</option>
-							<option>Thailand</option>
-							<option>Indonesia</option>
-							<option>Singapore</option>
-							<option>Vietnam</option>
-						</select>
-					</div>
-					<div class="flex-1 min-w-[200px]">
-						<label class="block text-sm font-medium text-gray-300 mb-1">Search</label>
-						<input type="text" placeholder="Search athletes or events..." class="input-dark">
-					</div>
-				</div>
-			</div>
+
 
             <!-- Medal Tally Section -->
             <div id="medal-tally" class="card overflow-hidden mb-8 reveal">
@@ -187,255 +167,7 @@
                 </div>
             </div>
 
-            <!-- Filters -->
-            <div class="card p-6 mb-8 reveal">
-                <div class="flex flex-wrap gap-4 items-center">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-300 mb-1">Filter by Sport</label>
-                        <select id="sport-filter" class="select-dark w-48">
-                            <option value="all">All Sports</option>
-                            <option value="Badminton">Badminton</option>
-                            <option value="Swimming">Swimming</option>
-                            <option value="Shooting">Shooting</option>
-                            <option value="Diving">Diving</option>
-                            <option value="Archery">Archery</option>
-                            <option value="Athletics">Athletics</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-300 mb-1">Filter by Country</label>
-                        <select id="country-filter" class="select-dark w-48">
-                            <option value="all">All Countries</option>
-                            <option value="Malaysia">Malaysia</option>
-                            <option value="Thailand">Thailand</option>
-                            <option value="Indonesia">Indonesia</option>
-                            <option value="Singapore">Singapore</option>
-                            <option value="Vietnam">Vietnam</option>
-                        </select>
-                    </div>
-                    <div class="flex-1 min-w-[200px]">
-                        <label class="block text-sm font-medium text-gray-300 mb-1">Search</label>
-                        <input id="search-input" type="text" placeholder="Search athletes or events..." class="input-dark">
-                    </div>
-                </div>
-            </div>
 
-            <!-- Malaysian Athletes Section -->
-            <div id="athletes" class="card overflow-hidden mb-8 reveal">
-                <div class="px-6 py-4 bg-dark-border border-b border-dark-border">
-                    <h2 class="text-2xl font-bold text-accent brand-font">Malaysian Athletes to Watch</h2>
-                    <p class="text-gray-300 mt-1">Our national heroes representing Malaysia</p>
-                </div>
-                <div class="p-6">
-                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <!-- Athlete Card 1 -->
-                        <div class="athlete-card card border border-dark-border hover:border-accent transition-colors cursor-pointer" data-sport="Badminton" onclick="showAthleteDetails(1)">
-                            <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1608196678348-10054f50c499?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2274')"></div>
-                            <div class="p-4">
-                                <h3 class="font-bold text-lg mb-1 text-white">Lee Chong Wei Jr.</h3>
-                                <p class="text-gray-300 text-sm mb-2">Badminton - Men's Singles</p>
-                                <div class="flex space-x-4 text-sm mb-3">
-                                    <div class="flex items-center">
-                                        <span class="text-accent mr-1">🥇</span>
-                                        <span class="font-semibold">3 Gold</span>
-                                    </div>
-                                    <div class="flex items-center">
-                                        <span class="text-gray-300 mr-1">🥈</span>
-                                        <span>1 Silver</span>
-                                    </div>
-                                </div>
-                                <div class="flex items-center justify-between">
-                                    <span class="text-xs text-accent">World Rank #2</span>
-                                    <span class="text-xs text-gray-400">Age: 25</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Athlete Card 2 -->
-                        <div class="athlete-card card border border-dark-border hover:border-accent transition-colors cursor-pointer" data-sport="Shooting" onclick="showAthleteDetails(2)">
-                            <div class="h-48 bg-cover bg-center" style="background-image: url('https://plus.unsplash.com/premium_photo-1664475744817-7155c591ad8e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2670')"></div>
-                            <div class="p-4">
-                                <h3 class="font-bold text-lg mb-1 text-white">Nur Suryani Mohamed Taibi</h3>
-                                <p class="text-gray-300 text-sm mb-2">Shooting - Women's 10m Air Rifle</p>
-                                <div class="flex space-x-4 text-sm mb-3">
-                                    <div class="flex items-center">
-                                        <span class="text-accent mr-1">🥇</span>
-                                        <span class="font-semibold">1 Gold</span>
-                                    </div>
-                                    <div class="flex items-center">
-                                        <span class="text-gray-300 mr-1">🥈</span>
-                                        <span>2 Silver</span>
-                                    </div>
-                                </div>
-                                <div class="flex items-center justify-between">
-                                    <span class="text-xs text-accent">World Rank #5</span>
-                                    <span class="text-xs text-gray-400">Age: 28</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Athlete Card 3 -->
-                        <div class="athlete-card card border border-dark-border hover:border-accent transition-colors cursor-pointer" data-sport="Swimming" onclick="showAthleteDetails(3)">
-                            <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
-                            <div class="p-4">
-                                <h3 class="font-bold text-lg mb-1 text-white">Lee Chong Wei Jr.</h3>
-                                <p class="text-gray-300 text-sm mb-2">Badminton - Men's Singles</p>
-                                <div class="flex space-x-4 text-sm mb-3">
-                                    <div class="flex items-center">
-                                        <span class="text-accent mr-1">🥇</span>
-                                        <span class="font-semibold">3 Gold</span>
-                                    </div>
-                                    <div class="flex items-center">
-                                        <span class="text-gray-400 mr-1">🥈</span>
-                                        <span>0 Silver</span>
-                                    </div>
-                                </div>
-                                <div class="text-xs text-gray-400">World Rank: #15</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="text-center mt-6">
-                        <a href="#" class="text-accent font-semibold hover:text-white transition-colors inline-flex items-center">
-                            View All Malaysian Athletes 
-                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Event Schedule Section -->
-			<div id="schedule" class="card overflow-hidden mb-8 reveal">
-				<div class="px-6 py-4 bg-dark-border border-b border-dark-border">
-					<h2 class="text-2xl font-bold text-accent brand-font">Event Schedule</h2>
-					<p class="text-gray-300 mt-1">Upcoming competitions and matches</p>
-				</div>
-				<div class="p-6">
-					<div class="event-schedule-grid">
-						<!-- Event 1 -->
-						<div class="event-schedule-item-compact">
-							<div class="event-header-compact">
-								<div class="event-date-compact event-date-primary">
-									<div class="day">15</div>
-									<div class="month">DEC</div>
-								</div>
-								<div class="event-info-compact">
-									<h4 class="event-title-compact">Athletics - 100m Finals</h4>
-									<p class="event-location-compact">National Stadium</p>
-									<p class="event-participants-compact">Malaysia vs Regional</p>
-								</div>
-							</div>
-							<div class="event-footer-compact">
-								<span class="event-time-compact">8:00 PM</span>
-								<span class="event-status-compact status-live">Live</span>
-							</div>
-						</div>
-
-						<!-- Event 2 -->
-						<div class="event-schedule-item-compact">
-							<div class="event-header-compact">
-								<div class="event-date-compact event-date-secondary">
-									<div class="day">16</div>
-									<div class="month">DEC</div>
-								</div>
-								<div class="event-info-compact">
-									<h4 class="event-title-compact">Badminton - Team Finals</h4>
-									<p class="event-location-compact">Axiata Arena</p>
-									<p class="event-participants-compact">Malaysia vs Indonesia</p>
-								</div>
-							</div>
-							<div class="event-footer-compact">
-								<span class="event-time-compact">2:00 PM</span>
-								<span class="event-status-compact status-upcoming">Upcoming</span>
-							</div>
-						</div>
-
-						<!-- Event 3 -->
-						<div class="event-schedule-item-compact">
-							<div class="event-header-compact">
-								<div class="event-date-compact event-date-accent">
-									<div class="day">17</div>
-									<div class="month">DEC</div>
-								</div>
-								<div class="event-info-compact">
-									<h4 class="event-title-compact">Swimming - 200m Finals</h4>
-									<p class="event-location-compact">National Aquatics Center</p>
-									<p class="event-participants-compact">Multiple Events</p>
-								</div>
-							</div>
-							<div class="event-footer-compact">
-								<span class="event-time-compact">10:00 AM</span>
-								<span class="event-status-compact status-upcoming">Upcoming</span>
-							</div>
-						</div>
-
-						<!-- Event 4 -->
-						<div class="event-schedule-item-compact">
-							<div class="event-header-compact">
-								<div class="event-date-compact event-date-dark">
-									<div class="day">18</div>
-									<div class="month">DEC</div>
-								</div>
-								<div class="event-info-compact">
-									<h4 class="event-title-compact">Weightlifting - Finals</h4>
-									<p class="event-location-compact">National Sports Complex</p>
-									<p class="event-participants-compact">Malaysia Contenders</p>
-								</div>
-							</div>
-							<div class="event-footer-compact">
-								<span class="event-time-compact">3:00 PM</span>
-								<span class="event-status-compact status-upcoming">Upcoming</span>
-							</div>
-						</div>
-
-						<!-- Event 5 -->
-						<div class="event-schedule-item-compact">
-							<div class="event-header-compact">
-								<div class="event-date-compact event-date-primary">
-									<div class="day">19</div>
-									<div class="month">DEC</div>
-								</div>
-								<div class="event-info-compact">
-									<h4 class="event-title-compact">Football - Semi Finals</h4>
-									<p class="event-location-compact">National Stadium</p>
-									<p class="event-participants-compact">Malaysia vs Vietnam</p>
-								</div>
-							</div>
-							<div class="event-footer-compact">
-								<span class="event-time-compact">5:00 PM</span>
-								<span class="event-status-compact status-upcoming">Upcoming</span>
-							</div>
-						</div>
-
-						<!-- Event 6 -->
-						<div class="event-schedule-item-compact">
-							<div class="event-header-compact">
-								<div class="event-date-compact event-date-secondary">
-									<div class="day">20</div>
-									<div class="month">DEC</div>
-								</div>
-								<div class="event-info-compact">
-									<h4 class="event-title-compact">Basketball - Finals</h4>
-									<p class="event-location-compact">MABA Stadium</p>
-									<p class="event-participants-compact">Malaysia vs Thailand</p>
-								</div>
-							</div>
-							<div class="event-footer-compact">
-								<span class="event-time-compact">7:00 PM</span>
-								<span class="event-status-compact status-upcoming">Upcoming</span>
-							</div>
-						</div>
-					</div>
-					
-					<!-- View All Events Button -->
-					<div class="text-center mt-8">
-						<button class="bg-dark-border hover:bg-accent text-white px-6 py-3 rounded-lg font-semibold transition-colors">
-							View Full Schedule
-						</button>
-					</div>
-				</div>
-			</div>
 
             <!-- SEA Games News Section -->
             <div id="news" class="card overflow-hidden reveal">
@@ -447,10 +179,13 @@
                     <div class="grid md:grid-cols-2 gap-6">
                         <!-- News Item 1 -->
                         <div class="card border border-dark-border hover:border-accent transition-colors">
-                            <div class="h-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                            <div class="h-40 bg-cover bg-center"
+                                style="background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                            </div>
                             <div class="p-4">
                                 <h3 class="font-bold text-lg mb-2 text-white">Malaysia Dominates Day 3</h3>
-                                <p class="text-gray-300 text-sm mb-3">Team Malaysia secures 5 gold medals in swimming and athletics events.</p>
+                                <p class="text-gray-300 text-sm mb-3">Team Malaysia secures 5 gold medals in swimming
+                                    and athletics events.</p>
                                 <div class="flex justify-between items-center text-sm text-gray-400">
                                     <span>2 hours ago</span>
                                     <a href="#" class="text-accent hover:text-white transition-colors">Read More</a>
@@ -460,10 +195,13 @@
 
                         <!-- News Item 2 -->
                         <div class="card border border-dark-border hover:border-accent transition-colors">
-                            <div class="h-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                            <div class="h-40 bg-cover bg-center"
+                                style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                            </div>
                             <div class="p-4">
                                 <h3 class="font-bold text-lg mb-2 text-white">New Records Set</h3>
-                                <p class="text-gray-300 text-sm mb-3">Three SEA Games records broken in track and field events yesterday.</p>
+                                <p class="text-gray-300 text-sm mb-3">Three SEA Games records broken in track and field
+                                    events yesterday.</p>
                                 <div class="flex justify-between items-center text-sm text-gray-400">
                                     <span>5 hours ago</span>
                                     <a href="#" class="text-accent hover:text-white transition-colors">Read More</a>
@@ -486,13 +224,16 @@
                     </div>
                     <p class="text-gray-300 font-light">The Heart of Malaysian Sports</p>
                     <div class="flex space-x-3 mt-4">
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">f</span>
                         </div>
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">t</span>
                         </div>
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">in</span>
                         </div>
                     </div>
@@ -502,17 +243,22 @@
                     <ul class="space-y-2 text-gray-300">
                         <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
                         <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
-                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA Games</a></li>
-                        <li><a href="community-notice-board.html" class="hover:text-accent transition-colors font-light">Community</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="community-notice-board.html"
+                                class="hover:text-accent transition-colors font-light">Community</a></li>
                         <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
-                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
                     </ul>
                 </div>
                 <div class="reveal">
                     <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
                     <ul class="space-y-2 text-gray-300">
-                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms & Conditions</a></li>
-                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
+                                Conditions</a></li>
+                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
+                                Policy</a></li>
                     </ul>
                 </div>
                 <div class="reveal">
@@ -530,22 +276,10 @@
         </div>
     </footer>
 
-    <!-- Athlete Details Modal -->
-    <div id="athlete-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
-        <div class="bg-dark-card rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-            <div class="p-6">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 id="modal-athlete-name" class="text-2xl font-bold text-accent brand-font"></h2>
-                    <button onclick="closeAthleteModal()" class="text-gray-400 hover:text-white text-2xl">&times;</button>
-                </div>
-                <div id="modal-athlete-content">
-                    <!-- Content will be dynamically inserted here -->
-                </div>
-            </div>
-        </div>
-    </div>
+
 
     <script src="assets/js/script.js"></script>
     <script src="assets/js/sea-games.js"></script>
 </body>
+
 </html>

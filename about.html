@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/js/tailwind-config.js"></script>
 </head>
+
 <body class="bg-dark-bg font-poppins">
     <!-- Header -->
     <header class="header-bg text-white sticky top-0 z-50">
@@ -18,9 +20,11 @@
                 </div>
 
                 <!-- Desktop Navigation -->
-                <nav class="hidden md:flex space-x-1">
+                <nav class="hidden lg:flex space-x-1">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link active">About</a>
@@ -29,15 +33,17 @@
 
                 <div class="flex items-center space-x-4">
                     <button class="btn-secondary text-sm">Login</button>
-                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
                 </div>
             </div>
 
             <!-- Mobile Menu -->
-            <div id="mobileMenu" class="mobile-menu md:hidden">
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
                 <div class="flex flex-col space-y-2 py-4">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link active">About</a>
@@ -53,7 +59,8 @@
             <div class="text-center">
                 <h1 class="text-4xl md:text-6xl font-bold mb-6 brand-font text-gradient reveal">About Us</h1>
                 <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto reveal">
-                    Discover the story behind WERA and Sportswork - our mission, vision, and commitment to Malaysian sports excellence
+                    Discover the story behind WERA and Sportswork - our mission, vision, and commitment to Malaysian
+                    sports excellence
                 </p>
             </div>
         </div>
@@ -67,16 +74,23 @@
                     <h2 class="text-3xl md:text-4xl font-bold mb-6 brand-font text-gradient">About WERA</h2>
                     <div class="space-y-4 text-gray-300">
                         <p class="text-lg">
-                            WERA (Web-based Elite Sports Resource Application) is Malaysia's premier digital platform dedicated to sports excellence and athlete development. Founded with the vision to revolutionize how Malaysian sports are managed, tracked, and celebrated.
+                            WERA (Web-based Elite Sports Resource Application) is Malaysia's premier digital platform
+                            dedicated to sports excellence and athlete development. Founded with the vision to
+                            revolutionize how Malaysian sports are managed, tracked, and celebrated.
                         </p>
                         <p>
-                            Our comprehensive platform serves as the central hub for athletes, coaches, sports organizations, and fans to connect, collaborate, and celebrate the spirit of Malaysian sports. From grassroots initiatives to elite competitions, WERA is committed to elevating every aspect of the sports ecosystem.
+                            Our comprehensive platform serves as the central hub for athletes, coaches, sports
+                            organizations, and fans to connect, collaborate, and celebrate the spirit of Malaysian
+                            sports. From grassroots initiatives to elite competitions, WERA is committed to elevating
+                            every aspect of the sports ecosystem.
                         </p>
                         <p>
-                            Through innovative technology and data-driven insights, we provide real-time tracking, performance analytics, and community engagement tools that empower athletes to reach their full potential while bringing fans closer to the action they love.
+                            Through innovative technology and data-driven insights, we provide real-time tracking,
+                            performance analytics, and community engagement tools that empower athletes to reach their
+                            full potential while bringing fans closer to the action they love.
                         </p>
                     </div>
-                    
+
                     <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6">
                         <div class="text-center">
                             <div class="text-3xl font-bold text-accent mb-2">50K+</div>
@@ -96,11 +110,10 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div>
-                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="WERA Platform" 
-                         class="rounded-lg shadow-2xl w-full h-96 object-cover">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        alt="WERA Platform" class="rounded-lg shadow-2xl w-full h-96 object-cover">
                 </div>
             </div>
         </div>
@@ -113,25 +126,32 @@
                 <div class="card p-8 reveal">
                     <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-6">
                         <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 7a2 2 0 114 0 2 2 0 01-4 0zm8 8a6 6 0 01-12 0v-.5a.5.5 0 01.5-.5h11a.5.5 0 01.5.5v.5z"/>
+                            <path
+                                d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 7a2 2 0 114 0 2 2 0 01-4 0zm8 8a6 6 0 01-12 0v-.5a.5.5 0 01.5-.5h11a.5.5 0 01.5.5v.5z" />
                         </svg>
                     </div>
                     <h3 class="text-2xl font-bold mb-4 text-white brand-font">Our Mission</h3>
                     <p class="text-gray-300">
-                        To empower Malaysian athletes and sports organizations through cutting-edge technology, fostering excellence, unity, and national pride in sports. We strive to create an inclusive ecosystem where every athlete has the tools, resources, and support to achieve their dreams.
+                        To empower Malaysian athletes and sports organizations through cutting-edge technology,
+                        fostering excellence, unity, and national pride in sports. We strive to create an inclusive
+                        ecosystem where every athlete has the tools, resources, and support to achieve their dreams.
                     </p>
                 </div>
-                
+
                 <div class="card p-8 reveal">
                     <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-6">
                         <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M10 12a2 2 0 100-4 2 2 0 000 4z"/>
-                            <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/>
+                            <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                            <path fill-rule="evenodd"
+                                d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                clip-rule="evenodd" />
                         </svg>
                     </div>
                     <h3 class="text-2xl font-bold mb-4 text-white brand-font">Our Vision</h3>
                     <p class="text-gray-300">
-                        To be the leading digital sports platform in Asia, transforming how sports are experienced, managed, and celebrated. We envision a future where technology and sports converge to create unprecedented opportunities for athletes, fans, and communities across Malaysia and beyond.
+                        To be the leading digital sports platform in Asia, transforming how sports are experienced,
+                        managed, and celebrated. We envision a future where technology and sports converge to create
+                        unprecedented opportunities for athletes, fans, and communities across Malaysia and beyond.
                     </p>
                 </div>
             </div>
@@ -143,32 +163,37 @@
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4 brand-font text-gradient">Our Journey</h2>
-                <p class="text-gray-300 max-w-2xl mx-auto">From a vision to revolutionize Malaysian sports to becoming the leading digital platform</p>
+                <p class="text-gray-300 max-w-2xl mx-auto">From a vision to revolutionize Malaysian sports to becoming
+                    the leading digital platform</p>
             </div>
-            
+
             <div class="grid md:grid-cols-4 gap-6">
                 <div class="text-center">
                     <div class="text-4xl font-bold text-accent mb-2">2018</div>
                     <h4 class="text-lg font-semibold text-white mb-2">The Beginning</h4>
-                    <p class="text-sm text-gray-400">WERA founded with a mission to digitize Malaysian sports management</p>
+                    <p class="text-sm text-gray-400">WERA founded with a mission to digitize Malaysian sports management
+                    </p>
                 </div>
-                
+
                 <div class="text-center">
                     <div class="text-4xl font-bold text-accent mb-2">2020</div>
                     <h4 class="text-lg font-semibold text-white mb-2">First Launch</h4>
-                    <p class="text-sm text-gray-400">Released our first digital platform for athlete registration and event management</p>
+                    <p class="text-sm text-gray-400">Released our first digital platform for athlete registration and
+                        event management</p>
                 </div>
-                
+
                 <div class="text-center">
                     <div class="text-4xl font-bold text-accent mb-2">2022</div>
                     <h4 class="text-lg font-semibold text-white mb-2">National Expansion</h4>
-                    <p class="text-sm text-gray-400">Partnership with Ministry of Sports expanded our reach to all 13 states</p>
+                    <p class="text-sm text-gray-400">Partnership with Ministry of Sports expanded our reach to all 13
+                        states</p>
                 </div>
-                
+
                 <div class="text-center">
                     <div class="text-4xl font-bold text-accent mb-2">2024</div>
                     <h4 class="text-lg font-semibold text-white mb-2">Digital Transformation</h4>
-                    <p class="text-sm text-gray-400">Launched AI-powered analytics and comprehensive sports ecosystem</p>
+                    <p class="text-sm text-gray-400">Launched AI-powered analytics and comprehensive sports ecosystem
+                    </p>
                 </div>
             </div>
         </div>
@@ -181,60 +206,72 @@
                 <h2 class="text-3xl md:text-4xl font-bold mb-4 brand-font text-gradient">Our Core Values</h2>
                 <p class="text-gray-300 max-w-2xl mx-auto">The principles that guide everything we do</p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <div class="card p-6 text-center">
                     <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                            <path fill-rule="evenodd"
+                                d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                                clip-rule="evenodd" />
                         </svg>
                     </div>
                     <h4 class="text-lg font-semibold text-white mb-2">Passion</h4>
-                    <p class="text-sm text-gray-400">Driven by our love for Malaysian sports and commitment to excellence</p>
+                    <p class="text-sm text-gray-400">Driven by our love for Malaysian sports and commitment to
+                        excellence</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            <path fill-rule="evenodd"
+                                d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                clip-rule="evenodd" />
                         </svg>
                     </div>
                     <h4 class="text-lg font-semibold text-white mb-2">Integrity</h4>
-                    <p class="text-sm text-gray-400">Upholding transparency, fairness, and ethical standards in all operations</p>
+                    <p class="text-sm text-gray-400">Upholding transparency, fairness, and ethical standards in all
+                        operations</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/>
+                            <path
+                                d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                         </svg>
                     </div>
                     <h4 class="text-lg font-semibold text-white mb-2">Community</h4>
-                    <p class="text-sm text-gray-400">Building inclusive spaces where athletes, coaches, and fans thrive together</p>
+                    <p class="text-sm text-gray-400">Building inclusive spaces where athletes, coaches, and fans thrive
+                        together</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                            <path fill-rule="evenodd"
+                                d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z"
+                                clip-rule="evenodd" />
                         </svg>
                     </div>
                     <h4 class="text-lg font-semibold text-white mb-2">Innovation</h4>
-                    <p class="text-sm text-gray-400">Continuously pushing boundaries with cutting-edge technology and solutions</p>
+                    <p class="text-sm text-gray-400">Continuously pushing boundaries with cutting-edge technology and
+                        solutions</p>
                 </div>
             </div>
         </div>
     </section>
 
-    
+
     <!-- Partnerships Section -->
     <section class="py-20 section-bg">
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4 brand-font text-gradient">Strategic Partners</h2>
-                <p class="text-gray-300 max-w-2xl mx-auto">Collaborating with leading organizations to advance Malaysian sports</p>
+                <p class="text-gray-300 max-w-2xl mx-auto">Collaborating with leading organizations to advance Malaysian
+                    sports</p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <div class="card p-6 text-center">
                     <div class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -243,7 +280,7 @@
                     <h4 class="text-lg font-semibold text-white mb-2">Ministry of Sports</h4>
                     <p class="text-sm text-gray-400">Official government partner for national sports development</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <span class="text-2xl font-bold text-accent">OCM</span>
@@ -251,7 +288,7 @@
                     <h4 class="text-lg font-semibold text-white mb-2">Olympic Council</h4>
                     <p class="text-sm text-gray-400">Technical partner for Olympic athlete development</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <span class="text-2xl font-bold text-accent">MNS</span>
@@ -259,7 +296,7 @@
                     <h4 class="text-lg font-semibold text-white mb-2">National Sports Council</h4>
                     <p class="text-sm text-gray-400">Strategic partner for athlete training programs</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                         <span class="text-2xl font-bold text-accent">MAS</span>
@@ -268,7 +305,7 @@
                     <p class="text-sm text-gray-400">Official travel partner for national teams</p>
                 </div>
             </div>
-            
+
             <div class="mt-12 text-center">
                 <div class="inline-flex items-center space-x-8 text-gray-400">
                     <div class="flex items-center space-x-2">
@@ -293,25 +330,30 @@
         <div class="container mx-auto px-4">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="order-2 lg:order-1">
-                    <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Sportswork Team" 
-                         class="rounded-lg shadow-2xl w-full h-96 object-cover">
+                    <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        alt="Sportswork Team" class="rounded-lg shadow-2xl w-full h-96 object-cover">
                 </div>
-                
+
                 <div class="order-1 lg:order-2 reveal">
                     <h2 class="text-3xl md:text-4xl font-bold mb-6 brand-font text-gradient">About Sportswork</h2>
                     <div class="space-y-4 text-gray-300">
                         <p class="text-lg">
-                            Sportswork is the innovative technology division behind WERA, comprising a dedicated team of sports enthusiasts, developers, and industry experts committed to revolutionizing sports technology in Malaysia.
+                            Sportswork is the innovative technology division behind WERA, comprising a dedicated team of
+                            sports enthusiasts, developers, and industry experts committed to revolutionizing sports
+                            technology in Malaysia.
                         </p>
                         <p>
-                            Our multidisciplinary team brings together expertise from sports management, software engineering, data analytics, and user experience design to create solutions that address the unique challenges faced by the Malaysian sports community.
+                            Our multidisciplinary team brings together expertise from sports management, software
+                            engineering, data analytics, and user experience design to create solutions that address the
+                            unique challenges faced by the Malaysian sports community.
                         </p>
                         <p>
-                            We believe in the power of technology to enhance athletic performance, streamline sports administration, and create engaging fan experiences. Every product we develop is crafted with passion, precision, and a deep understanding of the sports ecosystem.
+                            We believe in the power of technology to enhance athletic performance, streamline sports
+                            administration, and create engaging fan experiences. Every product we develop is crafted
+                            with passion, precision, and a deep understanding of the sports ecosystem.
                         </p>
                     </div>
-                    
+
                     <div class="mt-8">
                         <h4 class="text-xl font-bold mb-4 text-white">Core Values</h4>
                         <div class="grid md:grid-cols-2 gap-4">
@@ -326,21 +368,24 @@
                                 <div class="w-2 h-2 bg-accent rounded-full mt-2"></div>
                                 <div>
                                     <h5 class="font-semibold text-white mb-1">Excellence</h5>
-                                    <p class="text-sm text-gray-400">Committed to the highest standards in everything we do</p>
+                                    <p class="text-sm text-gray-400">Committed to the highest standards in everything we
+                                        do</p>
                                 </div>
                             </div>
                             <div class="flex items-start space-x-3">
                                 <div class="w-2 h-2 bg-accent rounded-full mt-2"></div>
                                 <div>
                                     <h5 class="font-semibold text-white mb-1">Community</h5>
-                                    <p class="text-sm text-gray-400">Building connections that strengthen Malaysian sports</p>
+                                    <p class="text-sm text-gray-400">Building connections that strengthen Malaysian
+                                        sports</p>
                                 </div>
                             </div>
                             <div class="flex items-start space-x-3">
                                 <div class="w-2 h-2 bg-accent rounded-full mt-2"></div>
                                 <div>
                                     <h5 class="font-semibold text-white mb-1">Integrity</h5>
-                                    <p class="text-sm text-gray-400">Operating with transparency and ethical principles</p>
+                                    <p class="text-sm text-gray-400">Operating with transparency and ethical principles
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -355,75 +400,82 @@
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4 brand-font text-gradient">Our Achievements</h2>
-                <p class="text-gray-300 max-w-2xl mx-auto">Celebrating milestones and recognition in Malaysian sports technology</p>
+                <p class="text-gray-300 max-w-2xl mx-auto">Celebrating milestones and recognition in Malaysian sports
+                    technology</p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <div class="card p-6 text-center">
                     <div class="text-4xl font-bold text-accent mb-2">2023</div>
                     <h4 class="text-lg font-semibold text-white mb-2">National Sports Tech Award</h4>
                     <p class="text-sm text-gray-400">Best Digital Platform for Sports Excellence</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="text-4xl font-bold text-accent mb-2">100K+</div>
                     <h4 class="text-lg font-semibold text-white mb-2">Active Users</h4>
                     <p class="text-sm text-gray-400">Growing community of athletes and coaches</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="text-4xl font-bold text-accent mb-2">500+</div>
                     <h4 class="text-lg font-semibold text-white mb-2">Events Managed</h4>
                     <p class="text-sm text-gray-400">Successful competitions and tournaments</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
                     <div class="text-4xl font-bold text-accent mb-2">15</div>
                     <h4 class="text-lg font-semibold text-white mb-2">Sports Disciplines</h4>
                     <p class="text-sm text-gray-400">Comprehensive coverage across major sports</p>
                 </div>
             </div>
-            
+
             <div class="mt-12 grid md:grid-cols-3 gap-8">
                 <div class="card p-6">
                     <div class="flex items-start space-x-4">
                         <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
                             <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                             </svg>
                         </div>
                         <div>
                             <h4 class="text-lg font-semibold text-white mb-2">Ministry of Sports Partnership</h4>
-                            <p class="text-sm text-gray-400">Official digital platform partner for Malaysian sports development initiatives</p>
+                            <p class="text-sm text-gray-400">Official digital platform partner for Malaysian sports
+                                development initiatives</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="card p-6">
                     <div class="flex items-start space-x-4">
                         <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
                             <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm5 6a1 1 0 10-2 0v3.586l-1.293-1.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 11.586V8z" clip-rule="evenodd"/>
+                                <path fill-rule="evenodd"
+                                    d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm5 6a1 1 0 10-2 0v3.586l-1.293-1.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 11.586V8z"
+                                    clip-rule="evenodd" />
                             </svg>
                         </div>
                         <div>
                             <h4 class="text-lg font-semibold text-white mb-2">ISO 27001 Certified</h4>
-                            <p class="text-sm text-gray-400">Internationally recognized information security management system</p>
+                            <p class="text-sm text-gray-400">Internationally recognized information security management
+                                system</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="card p-6">
                     <div class="flex items-start space-x-4">
                         <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
                             <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M2 10a8 8 0 018-8v8h8a8 8 0 11-16 0z"/>
-                                <path d="M12 2.252A8.014 8.014 0 0117.748 8H12V2.252z"/>
+                                <path d="M2 10a8 8 0 018-8v8h8a8 8 0 11-16 0z" />
+                                <path d="M12 2.252A8.014 8.014 0 0117.748 8H12V2.252z" />
                             </svg>
                         </div>
                         <div>
                             <h4 class="text-lg font-semibold text-white mb-2">ASEAN Sports Tech Innovation</h4>
-                            <p class="text-sm text-gray-400">Regional recognition for innovative sports technology solutions</p>
+                            <p class="text-sm text-gray-400">Regional recognition for innovative sports technology
+                                solutions</p>
                         </div>
                     </div>
                 </div>
@@ -436,71 +488,72 @@
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4 brand-font text-gradient">Leadership Team</h2>
-                <p class="text-gray-300 max-w-2xl mx-auto">Meet the passionate individuals driving WERA and Sportswork forward</p>
+                <p class="text-gray-300 max-w-2xl mx-auto">Meet the passionate individuals driving WERA and Sportswork
+                    forward</p>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="CEO" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="CEO" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">Ahmad Rahman</h3>
                     <p class="text-accent mb-3">Chief Executive Officer</p>
-                    <p class="text-sm text-gray-400">Former national athlete with 15+ years in sports management and technology innovation</p>
+                    <p class="text-sm text-gray-400">Former national athlete with 15+ years in sports management and
+                        technology innovation</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="CTO" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="CTO" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">Sarah Lim</h3>
                     <p class="text-accent mb-3">Chief Technology Officer</p>
-                    <p class="text-sm text-gray-400">Tech visionary specializing in sports analytics and digital transformation</p>
+                    <p class="text-sm text-gray-400">Tech visionary specializing in sports analytics and digital
+                        transformation</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="COO" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="COO" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">Michael Chen</h3>
                     <p class="text-accent mb-3">Chief Operations Officer</p>
-                    <p class="text-sm text-gray-400">Expert in sports operations and community building with global experience</p>
+                    <p class="text-sm text-gray-400">Expert in sports operations and community building with global
+                        experience</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="Head of Marketing" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="Head of Marketing" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">Nina Patel</h3>
                     <p class="text-accent mb-3">Head of Marketing</p>
-                    <p class="text-sm text-gray-400">Brand strategist passionate about sports marketing and community engagement</p>
+                    <p class="text-sm text-gray-400">Brand strategist passionate about sports marketing and community
+                        engagement</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="Head of Product" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="Head of Product" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">David Wong</h3>
                     <p class="text-accent mb-3">Head of Product</p>
-                    <p class="text-sm text-gray-400">Product development leader focused on user-centric sports technology solutions</p>
+                    <p class="text-sm text-gray-400">Product development leader focused on user-centric sports
+                        technology solutions</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1580489941476-5b5f2a772eaf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="Head of Analytics" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1580489941476-5b5f2a772eaf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="Head of Analytics" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">Dr. Aisha Hassan</h3>
                     <p class="text-accent mb-3">Head of Analytics</p>
-                    <p class="text-sm text-gray-400">Data scientist specializing in sports performance analytics and predictive modeling</p>
+                    <p class="text-sm text-gray-400">Data scientist specializing in sports performance analytics and
+                        predictive modeling</p>
                 </div>
-                
+
                 <div class="card p-6 text-center">
-                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80" 
-                         alt="Head of Partnerships" 
-                         class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                        alt="Head of Partnerships" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
                     <h3 class="text-xl font-bold text-white mb-2">Raj Kumar</h3>
                     <p class="text-accent mb-3">Head of Partnerships</p>
-                    <p class="text-sm text-gray-400">Strategic partnership developer building relationships with sports organizations nationwide</p>
+                    <p class="text-sm text-gray-400">Strategic partnership developer building relationships with sports
+                        organizations nationwide</p>
                 </div>
             </div>
         </div>
@@ -511,53 +564,54 @@
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4 brand-font text-gradient">What People Say About WERA</h2>
-                <p class="text-gray-300 max-w-2xl mx-auto">Hear from athletes, coaches, and sports organizations who use WERA</p>
+                <p class="text-gray-300 max-w-2xl mx-auto">Hear from athletes, coaches, and sports organizations who use
+                    WERA</p>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="card p-6">
                     <div class="flex items-center mb-4">
-                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" 
-                             alt="Athlete" 
-                             class="w-12 h-12 rounded-full mr-4 object-cover">
+                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                            alt="Athlete" class="w-12 h-12 rounded-full mr-4 object-cover">
                         <div>
                             <h4 class="font-semibold text-white">Mohamed Zain</h4>
                             <p class="text-sm text-accent">National Sprinter</p>
                         </div>
                     </div>
-                    <p class="text-gray-300 italic">"WERA has transformed how I track my performance and connect with coaches. The analytics help me identify areas for improvement I never knew existed."</p>
+                    <p class="text-gray-300 italic">"WERA has transformed how I track my performance and connect with
+                        coaches. The analytics help me identify areas for improvement I never knew existed."</p>
                     <div class="flex mt-4">
                         <span class="text-accent">★★★★★</span>
                     </div>
                 </div>
-                
+
                 <div class="card p-6">
                     <div class="flex items-center mb-4">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" 
-                             alt="Coach" 
-                             class="w-12 h-12 rounded-full mr-4 object-cover">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                            alt="Coach" class="w-12 h-12 rounded-full mr-4 object-cover">
                         <div>
                             <h4 class="font-semibold text-white">Linda Tan</h4>
                             <p class="text-sm text-accent">Swimming Coach</p>
                         </div>
                     </div>
-                    <p class="text-gray-300 italic">"Managing 30 athletes was challenging before WERA. Now I can monitor progress, schedule training, and communicate with my team all in one platform."</p>
+                    <p class="text-gray-300 italic">"Managing 30 athletes was challenging before WERA. Now I can monitor
+                        progress, schedule training, and communicate with my team all in one platform."</p>
                     <div class="flex mt-4">
                         <span class="text-accent">★★★★★</span>
                     </div>
                 </div>
-                
+
                 <div class="card p-6">
                     <div class="flex items-center mb-4">
-                        <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" 
-                             alt="Admin" 
-                             class="w-12 h-12 rounded-full mr-4 object-cover">
+                        <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                            alt="Admin" class="w-12 h-12 rounded-full mr-4 object-cover">
                         <div>
                             <h4 class="font-semibold text-white">James Lim</h4>
                             <p class="text-sm text-accent">Sports Association Admin</p>
                         </div>
                     </div>
-                    <p class="text-gray-300 italic">"WERA has streamlined our entire competition management process. From registration to results publishing, everything is now automated and efficient."</p>
+                    <p class="text-gray-300 italic">"WERA has streamlined our entire competition management process.
+                        From registration to results publishing, everything is now automated and efficient."</p>
                     <div class="flex mt-4">
                         <span class="text-accent">★★★★★</span>
                     </div>
@@ -576,19 +630,22 @@
                         Empowering Malaysian sports through innovative technology and community engagement.
                     </p>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
                     <ul class="space-y-2 text-gray-300">
                         <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
                         <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
-                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA Games</a></li>
-                        <li><a href="community-notice-board.html" class="hover:text-accent transition-colors font-light">Community</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="community-notice-board.html"
+                                class="hover:text-accent transition-colors font-light">Community</a></li>
                         <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
-                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
                     <ul class="space-y-2 text-gray-400 text-sm">
@@ -596,7 +653,7 @@
                         <li><a href="privacy.html" class="hover:text-accent transition-colors">Privacy Policy</a></li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="font-bold mb-4 text-accent brand-font">Connect</h4>
                     <ul class="space-y-2 text-gray-400 text-sm">
@@ -607,7 +664,7 @@
                     </ul>
                 </div>
             </div>
-            
+
             <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400 text-sm">
                 <p>&copy; 2024 WERA & Sportswork. All rights reserved.</p>
             </div>
@@ -616,10 +673,11 @@
 
     <script src="assets/js/script.js"></script>
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // Basic initialization
             console.log('About page loaded');
         });
     </script>
 </body>
+
 </html>

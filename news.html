@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/js/tailwind-config.js"></script>
 </head>
+
 <body class="bg-dark-bg font-poppins">
     <!-- Header -->
     <header class="header-bg text-white sticky top-0 z-50">
@@ -18,9 +20,11 @@
                 </div>
 
                 <!-- Desktop Navigation -->
-                <nav class="hidden md:flex space-x-1">
+                <nav class="hidden lg:flex space-x-1">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link active">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -29,15 +33,17 @@
 
                 <div class="flex items-center space-x-4">
                     <button class="btn-secondary text-sm">Login</button>
-                    <button class="md:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
                 </div>
             </div>
 
             <!-- Mobile Menu -->
-            <div id="mobileMenu" class="mobile-menu md:hidden">
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
                 <div class="flex flex-col space-y-2 py-4">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="news.html" class="nav-link active">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
                     <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
                     <a href="community-notice-board.html" class="nav-link">Community</a>
                     <a href="about.html" class="nav-link">About</a>
@@ -51,133 +57,65 @@
     <section class="hero-bg text-white relative overflow-hidden py-20">
         <div class="container mx-auto px-4 relative z-10">
             <div class="text-center max-w-4xl mx-auto">
-                <h1 class="text-4xl md:text-5xl font-bold mb-6 brand-font text-gradient reveal">News & Articles</h1>
-                <p class="text-xl opacity-90 reveal mb-8">Stay updated with the latest sports news, insights, and stories from Malaysia and beyond</p>
-                
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 brand-font text-gradient reveal">News & Articles Hub</h1>
+                <p class="text-xl opacity-90 reveal mb-8">Stay updated with the latest Malaysian sports stories,
+                    features, and exclusive insights</p>
+
                 <!-- News Search Bar -->
                 <div class="max-w-2xl mx-auto reveal">
                     <div class="relative">
-                        <input 
-                            type="text" 
-                            id="news-search"
-                            placeholder="Search news, articles, topics..." 
+
+                        <input type="text" id="news-search" placeholder="Search news, articles, topics..."
                             class="w-full bg-dark-card/80 border border-dark-border rounded-full px-6 py-4 pr-12 text-white placeholder-gray-400 focus:outline-none focus:border-accent transition-colors"
-                            onkeyup="searchNews(event)"
-                        >
-                        <button class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-accent text-dark-bg rounded-full p-2 hover:bg-opacity-90 transition-colors" onclick="performSearch()">
+                            onkeyup="searchNews(event)">
+                        <button
+                            class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-accent text-dark-bg rounded-full p-2 hover:bg-opacity-90 transition-colors"
+                            onclick="performSearch()">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                             </svg>
                         </button>
                     </div>
                     <div id="search-results" class="mt-4 text-center text-gray-300 hidden"></div>
                 </div>
+
             </div>
         </div>
     </section>
 
     <!-- News Categories -->
-    <section class="py-12 section-bg">
+    <section id="news-hub" class="py-12 section-bg">
         <div class="container mx-auto px-4">
             <div class="flex flex-wrap justify-center gap-4 reveal">
-                <button onclick="filterByCategory('all')" class="category-btn active px-6 py-3 rounded-full bg-accent text-dark-bg font-semibold transition-all hover:scale-105">
+                <button onclick="filterByCategory('all')"
+                    class="category-btn active px-6 py-3 rounded-full bg-accent text-dark-bg font-semibold transition-all hover:scale-105">
                     All News
                 </button>
-                <button onclick="filterByCategory('football')" class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
+                <button onclick="filterByCategory('football')"
+                    class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
                     ⚽ Football
                 </button>
-                <button onclick="filterByCategory('badminton')" class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
+                <button onclick="filterByCategory('badminton')"
+                    class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
                     🏸 Badminton
                 </button>
-                <button onclick="filterByCategory('swimming')" class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
+                <button onclick="filterByCategory('swimming')"
+                    class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
                     🏊 Swimming
                 </button>
-                <button onclick="filterByCategory('athletics')" class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
+                <button onclick="filterByCategory('athletics')"
+                    class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
                     🏃 Athletics
                 </button>
-                <button onclick="filterByCategory('sea-games')" class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
+                <button onclick="filterByCategory('sea-games')"
+                    class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
                     🏆 SEA Games
                 </button>
-                <button onclick="filterByCategory('community')" class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
+                <button onclick="filterByCategory('community')"
+                    class="category-btn px-6 py-3 rounded-full bg-dark-card border border-dark-border text-white font-semibold transition-all hover:border-accent hover:text-accent">
                     👥 Community
                 </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Articles -->
-    <section class="py-20 section-bg-alt">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl font-bold mb-12 text-center brand-font text-gradient reveal">Featured Articles</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Featured Article 1 -->
-                <article class="card reveal featured-article" data-category="football">
-                    <div class="news-image h-48" style="background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
-                    <div class="p-6">
-                        <div class="flex items-center space-x-2 mb-3">
-                            <span class="category-badge category-featured">Featured</span>
-                            <span class="category-badge category-football">Football</span>
-                            <span class="text-gray-400 text-sm">5 min read</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-white">Malaysia's Historic Victory: Breaking Down the Championship Win</h3>
-                        <p class="text-gray-300 mb-4">An in-depth analysis of Malaysia's groundbreaking performance that secured the championship title after decades of effort.</p>
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-2">
-                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Author" class="w-8 h-8 rounded-full">
-                                <span class="text-gray-400 text-sm">Ahmad Rahman</span>
-                            </div>
-                            <button onclick="openArticle(1)" class="text-accent font-semibold hover:text-white transition-colors">
-                                Read More →
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Featured Article 2 -->
-                <article class="card reveal featured-article" data-category="badminton">
-                    <div class="news-image h-48" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
-                    <div class="p-6">
-                        <div class="flex items-center space-x-2 mb-3">
-                            <span class="category-badge category-featured">Featured</span>
-                            <span class="category-badge category-badminton">Badminton</span>
-                            <span class="text-gray-400 text-sm">8 min read</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-white">The Rise of Malaysian Youth Sports: A New Generation</h3>
-                        <p class="text-gray-300 mb-4">How grassroots programs and government initiatives are shaping the future of Malaysian sports through youth development.</p>
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-2">
-                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Author" class="w-8 h-8 rounded-full">
-                                <span class="text-gray-400 text-sm">Sarah Lim</span>
-                            </div>
-                            <button onclick="openArticle(2)" class="text-accent font-semibold hover:text-white transition-colors">
-                                Read More →
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Featured Article 3 -->
-                <article class="card reveal featured-article" data-category="sea-games">
-                    <div class="news-image h-48" style="background-image: url('https://images.unsplash.com/photo-1536922246289-88c42f957773?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
-                    <div class="p-6">
-                        <div class="flex items-center space-x-2 mb-3">
-                            <span class="category-badge category-featured">Featured</span>
-                            <span class="category-badge category-sea-games">SEA Games</span>
-                            <span class="text-gray-400 text-sm">6 min read</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3 text-white">SEA Games 2025: Malaysia's Preparation Strategy</h3>
-                        <p class="text-gray-300 mb-4">Exclusive insights into Malaysia's comprehensive preparation strategy for the upcoming SEA Games 2025.</p>
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-2">
-                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Author" class="w-8 h-8 rounded-full">
-                                <span class="text-gray-400 text-sm">Michael Chen</span>
-                            </div>
-                            <button onclick="openArticle(3)" class="text-accent font-semibold hover:text-white transition-colors">
-                                Read More →
-                            </button>
-                        </div>
-                    </div>
-                </article>
             </div>
         </div>
     </section>
@@ -190,37 +128,51 @@
                 <aside class="lg:w-1/4">
                     <div class="card p-6 sticky top-24">
                         <h3 class="text-xl font-bold mb-6 text-accent">Filter Articles</h3>
-                        
+
                         <!-- Category Filter -->
                         <div class="mb-6">
                             <h4 class="font-semibold mb-3 text-white">Category</h4>
                             <div class="space-y-2">
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="all" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="all"
+                                        onchange="filterArticles()">
                                     <span>All Categories</span>
                                 </label>
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="football" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="football"
+                                        onchange="filterArticles()">
                                     <span>Football</span>
                                 </label>
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="badminton" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="badminton"
+                                        onchange="filterArticles()">
                                     <span>Badminton</span>
                                 </label>
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="swimming" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="swimming"
+                                        onchange="filterArticles()">
                                     <span>Swimming</span>
                                 </label>
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="athletics" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="athletics"
+                                        onchange="filterArticles()">
                                     <span>Athletics</span>
                                 </label>
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="sea-games" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="sea-games"
+                                        onchange="filterArticles()">
                                     <span>SEA Games</span>
                                 </label>
-                                <label class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
-                                    <input type="checkbox" class="rounded filter-checkbox" value="community" onchange="filterArticles()">
+                                <label
+                                    class="flex items-center space-x-2 text-gray-300 hover:text-white cursor-pointer">
+                                    <input type="checkbox" class="rounded filter-checkbox" value="community"
+                                        onchange="filterArticles()">
                                     <span>Community</span>
                                 </label>
                             </div>
@@ -229,7 +181,9 @@
                         <!-- Date Filter -->
                         <div class="mb-6">
                             <h4 class="font-semibold mb-3 text-white">Date Range</h4>
-                            <select class="w-full bg-dark-card border border-dark-border rounded-lg px-3 py-2 text-white" onchange="filterArticles()">
+                            <select
+                                class="w-full bg-dark-card border border-dark-border rounded-lg px-3 py-2 text-white"
+                                onchange="filterArticles()">
                                 <option value="">All Time</option>
                                 <option value="today">Today</option>
                                 <option value="week">This Week</option>
@@ -241,7 +195,9 @@
                         <!-- Sort Options -->
                         <div>
                             <h4 class="font-semibold mb-3 text-white">Sort By</h4>
-                            <select class="w-full bg-dark-card border border-dark-border rounded-lg px-3 py-2 text-white" onchange="sortArticles()">
+                            <select
+                                class="w-full bg-dark-card border border-dark-border rounded-lg px-3 py-2 text-white"
+                                onchange="sortArticles()">
                                 <option value="latest">Latest First</option>
                                 <option value="popular">Most Popular</option>
                                 <option value="trending">Trending</option>
@@ -258,14 +214,20 @@
                         <div class="flex items-center space-x-4">
                             <span class="text-gray-400" id="article-count">24 Articles</span>
                             <div class="flex space-x-2">
-                                <button onclick="setViewMode('grid')" class="p-2 rounded bg-dark-card border border-dark-border hover:bg-accent transition-colors">
+                                <button onclick="setViewMode('grid')"
+                                    class="p-2 rounded bg-dark-card border border-dark-border hover:bg-accent transition-colors">
                                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                                        <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM13 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2h-2z"></path>
+                                        <path
+                                            d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM13 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2h-2z">
+                                        </path>
                                     </svg>
                                 </button>
-                                <button onclick="setViewMode('list')" class="p-2 rounded bg-dark-card border border-dark-border hover:bg-accent transition-colors">
+                                <button onclick="setViewMode('list')"
+                                    class="p-2 rounded bg-dark-card border border-dark-border hover:bg-accent transition-colors">
                                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                                        <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+                                        <path fill-rule="evenodd"
+                                            d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+                                            clip-rule="evenodd"></path>
                                     </svg>
                                 </button>
                             </div>
@@ -277,21 +239,26 @@
                         <!-- Article 1 -->
                         <article class="card reveal article-item" data-category="football" data-date="2025-01-15">
                             <div class="flex flex-col md:flex-row gap-4">
-                                <div class="news-image h-48 md:h-32 md:w-48" style="background-image: url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                                <div class="news-image h-48 md:h-32 md:w-48"
+                                    style="background-image: url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                                </div>
                                 <div class="flex-1 p-6">
                                     <div class="flex items-center space-x-2 mb-2">
                                         <span class="category-badge category-football">Football</span>
                                         <span class="text-gray-400 text-sm">2 hours ago</span>
                                     </div>
-                                    <h3 class="text-lg font-bold mb-2 text-white">National Team Announces New Squad for Upcoming Qualifiers</h3>
-                                    <p class="text-gray-300 text-sm mb-3">Coach reveals 23-man squad featuring young talents and experienced veterans for crucial matches.</p>
+                                    <h3 class="text-lg font-bold mb-2 text-white">National Team Announces New Squad for
+                                        Upcoming Qualifiers</h3>
+                                    <p class="text-gray-300 text-sm mb-3">Coach reveals 23-man squad featuring young
+                                        talents and experienced veterans for crucial matches.</p>
                                     <div class="flex items-center justify-between">
                                         <div class="article-stats">
                                             <span>👁 1.2k views</span>
                                             <span>💬 12 comments</span>
                                             <span>🔖 45 saves</span>
                                         </div>
-                                        <button onclick="openArticle(4)" class="text-accent font-semibold hover:text-white transition-colors text-sm">
+                                        <button onclick="openArticle(4)"
+                                            class="text-accent font-semibold hover:text-white transition-colors text-sm">
                                             Read More →
                                         </button>
                                     </div>
@@ -302,21 +269,26 @@
                         <!-- Article 2 -->
                         <article class="card reveal article-item" data-category="badminton" data-date="2025-01-14">
                             <div class="flex flex-col md:flex-row gap-4">
-                                <div class="news-image h-48 md:h-32 md:w-48" style="background-image: url('https://images.unsplash.com/photo-1592656094227-a676a4176b42?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                                <div class="news-image h-48 md:h-32 md:w-48"
+                                    style="background-image: url('https://images.unsplash.com/photo-1592656094227-a676a4176b42?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                                </div>
                                 <div class="flex-1 p-6">
                                     <div class="flex items-center space-x-2 mb-2">
                                         <span class="category-badge category-badminton">Badminton</span>
                                         <span class="text-gray-400 text-sm">5 hours ago</span>
                                     </div>
-                                    <h3 class="text-lg font-bold mb-2 text-white">Young Shuttler Makes History at International Tournament</h3>
-                                    <p class="text-gray-300 text-sm mb-3">17-year-old prodigy defeats world number 3 to become youngest Malaysian to reach quarterfinals.</p>
+                                    <h3 class="text-lg font-bold mb-2 text-white">Young Shuttler Makes History at
+                                        International Tournament</h3>
+                                    <p class="text-gray-300 text-sm mb-3">17-year-old prodigy defeats world number 3 to
+                                        become youngest Malaysian to reach quarterfinals.</p>
                                     <div class="flex items-center justify-between">
                                         <div class="article-stats">
                                             <span>👁 3.5k views</span>
                                             <span>💬 28 comments</span>
                                             <span>🔖 89 saves</span>
                                         </div>
-                                        <button onclick="openArticle(5)" class="text-accent font-semibold hover:text-white transition-colors text-sm">
+                                        <button onclick="openArticle(5)"
+                                            class="text-accent font-semibold hover:text-white transition-colors text-sm">
                                             Read More →
                                         </button>
                                     </div>
@@ -327,21 +299,26 @@
                         <!-- Article 3 -->
                         <article class="card reveal article-item" data-category="swimming" data-date="2025-01-13">
                             <div class="flex flex-col md:flex-row gap-4">
-                                <div class="news-image h-48 md:h-32 md:w-48" style="background-image: url('https://images.unsplash.com/photo-1530549387789-4c1017266635?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                                <div class="news-image h-48 md:h-32 md:w-48"
+                                    style="background-image: url('https://images.unsplash.com/photo-1530549387789-4c1017266635?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                                </div>
                                 <div class="flex-1 p-6">
                                     <div class="flex items-center space-x-2 mb-2">
                                         <span class="category-badge category-swimming">Swimming</span>
                                         <span class="text-gray-400 text-sm">1 day ago</span>
                                     </div>
-                                    <h3 class="text-lg font-bold mb-2 text-white">National Swimming Championships Set New Records</h3>
-                                    <p class="text-gray-300 text-sm mb-3">Five national records broken as swimmers prepare for SEA Games qualification.</p>
+                                    <h3 class="text-lg font-bold mb-2 text-white">National Swimming Championships Set
+                                        New Records</h3>
+                                    <p class="text-gray-300 text-sm mb-3">Five national records broken as swimmers
+                                        prepare for SEA Games qualification.</p>
                                     <div class="flex items-center justify-between">
                                         <div class="article-stats">
                                             <span>👁 2.1k views</span>
                                             <span>💬 15 comments</span>
                                             <span>🔖 67 saves</span>
                                         </div>
-                                        <button onclick="openArticle(6)" class="text-accent font-semibold hover:text-white transition-colors text-sm">
+                                        <button onclick="openArticle(6)"
+                                            class="text-accent font-semibold hover:text-white transition-colors text-sm">
                                             Read More →
                                         </button>
                                     </div>
@@ -352,21 +329,26 @@
                         <!-- Article 4 -->
                         <article class="card reveal article-item" data-category="athletics" data-date="2025-01-12">
                             <div class="flex flex-col md:flex-row gap-4">
-                                <div class="news-image h-48 md:h-32 md:w-48" style="background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                                <div class="news-image h-48 md:h-32 md:w-48"
+                                    style="background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                                </div>
                                 <div class="flex-1 p-6">
                                     <div class="flex items-center space-x-2 mb-2">
                                         <span class="category-badge category-athletics">Athletics</span>
                                         <span class="text-gray-400 text-sm">2 days ago</span>
                                     </div>
-                                    <h3 class="text-lg font-bold mb-2 text-white">Sprint Breaks 10-Second Barrier for First Time</h3>
-                                    <p class="text-gray-300 text-sm mb-3">Historic achievement as Malaysian sprinter clocks 9.98s in 100m dash at international meet.</p>
+                                    <h3 class="text-lg font-bold mb-2 text-white">Sprint Breaks 10-Second Barrier for
+                                        First Time</h3>
+                                    <p class="text-gray-300 text-sm mb-3">Historic achievement as Malaysian sprinter
+                                        clocks 9.98s in 100m dash at international meet.</p>
                                     <div class="flex items-center justify-between">
                                         <div class="article-stats">
                                             <span>👁 5.8k views</span>
                                             <span>💬 42 comments</span>
                                             <span>🔖 156 saves</span>
                                         </div>
-                                        <button onclick="openArticle(7)" class="text-accent font-semibold hover:text-white transition-colors text-sm">
+                                        <button onclick="openArticle(7)"
+                                            class="text-accent font-semibold hover:text-white transition-colors text-sm">
                                             Read More →
                                         </button>
                                     </div>
@@ -377,21 +359,26 @@
                         <!-- Article 5 -->
                         <article class="card reveal article-item" data-category="sea-games" data-date="2025-01-11">
                             <div class="flex flex-col md:flex-row gap-4">
-                                <div class="news-image h-48 md:h-32 md:w-48" style="background-image: url('https://images.unsplash.com/photo-1576671081837-989d352c6b31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                                <div class="news-image h-48 md:h-32 md:w-48"
+                                    style="background-image: url('https://images.unsplash.com/photo-1576671081837-989d352c6b31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                                </div>
                                 <div class="flex-1 p-6">
                                     <div class="flex items-center space-x-2 mb-2">
                                         <span class="category-badge category-sea-games">SEA Games</span>
                                         <span class="text-gray-400 text-sm">3 days ago</span>
                                     </div>
-                                    <h3 class="text-lg font-bold mb-2 text-white">Malaysia Hosts SEA Games 2025 Preparation Meeting</h3>
-                                    <p class="text-gray-300 text-sm mb-3">Delegates from 11 nations gather in Kuala Lumpur to discuss final preparations for the regional games.</p>
+                                    <h3 class="text-lg font-bold mb-2 text-white">Malaysia Hosts SEA Games 2025
+                                        Preparation Meeting</h3>
+                                    <p class="text-gray-300 text-sm mb-3">Delegates from 11 nations gather in Kuala
+                                        Lumpur to discuss final preparations for the regional games.</p>
                                     <div class="flex items-center justify-between">
                                         <div class="article-stats">
                                             <span>👁 4.2k views</span>
                                             <span>💬 31 comments</span>
                                             <span>🔖 98 saves</span>
                                         </div>
-                                        <button onclick="openArticle(8)" class="text-accent font-semibold hover:text-white transition-colors text-sm">
+                                        <button onclick="openArticle(8)"
+                                            class="text-accent font-semibold hover:text-white transition-colors text-sm">
                                             Read More →
                                         </button>
                                     </div>
@@ -402,21 +389,26 @@
                         <!-- Article 6 -->
                         <article class="card reveal article-item" data-category="community" data-date="2025-01-10">
                             <div class="flex flex-col md:flex-row gap-4">
-                                <div class="news-image h-48 md:h-32 md:w-48" style="background-image: url('https://images.unsplash.com/photo-1546521286-801eb7b26e6f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')"></div>
+                                <div class="news-image h-48 md:h-32 md:w-48"
+                                    style="background-image: url('https://images.unsplash.com/photo-1546521286-801eb7b26e6f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80')">
+                                </div>
                                 <div class="flex-1 p-6">
                                     <div class="flex items-center space-x-2 mb-2">
                                         <span class="category-badge category-community">Community</span>
                                         <span class="text-gray-400 text-sm">4 days ago</span>
                                     </div>
-                                    <h3 class="text-lg font-bold mb-2 text-white">Community Sports Initiative Reaches 10,000 Participants</h3>
-                                    <p class="text-gray-300 text-sm mb-3">Nationwide program celebrates milestone with special events across Malaysia.</p>
+                                    <h3 class="text-lg font-bold mb-2 text-white">Community Sports Initiative Reaches
+                                        10,000 Participants</h3>
+                                    <p class="text-gray-300 text-sm mb-3">Nationwide program celebrates milestone with
+                                        special events across Malaysia.</p>
                                     <div class="flex items-center justify-between">
                                         <div class="article-stats">
                                             <span>👁 1.8k views</span>
                                             <span>💬 8 comments</span>
                                             <span>🔖 34 saves</span>
                                         </div>
-                                        <button onclick="openArticle(9)" class="text-accent font-semibold hover:text-white transition-colors text-sm">
+                                        <button onclick="openArticle(9)"
+                                            class="text-accent font-semibold hover:text-white transition-colors text-sm">
                                             Read More →
                                         </button>
                                     </div>
@@ -427,11 +419,15 @@
 
                     <!-- Pagination -->
                     <div class="flex justify-center mt-12 space-x-2">
-                        <button class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">Previous</button>
+                        <button
+                            class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">Previous</button>
                         <button class="px-4 py-2 bg-accent rounded-lg text-white">1</button>
-                        <button class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">2</button>
-                        <button class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">3</button>
-                        <button class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">Next</button>
+                        <button
+                            class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">2</button>
+                        <button
+                            class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">3</button>
+                        <button
+                            class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">Next</button>
                     </div>
                 </main>
             </div>
@@ -447,7 +443,8 @@
                         <h2 id="modal-title" class="text-2xl font-bold text-white"></h2>
                         <button onclick="closeArticle()" class="text-gray-400 hover:text-white">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
                             </svg>
                         </button>
                     </div>
@@ -469,13 +466,16 @@
                     </div>
                     <p class="text-gray-300 font-light">The Heart of Malaysian Sports</p>
                     <div class="flex space-x-3 mt-4">
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">f</span>
                         </div>
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">t</span>
                         </div>
-                        <div class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
                             <span class="text-white font-bold">in</span>
                         </div>
                     </div>
@@ -485,17 +485,22 @@
                     <ul class="space-y-2 text-gray-300">
                         <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
                         <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
-                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA Games</a></li>
-                        <li><a href="community-notice-board.html" class="hover:text-accent transition-colors font-light">Community</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="community-notice-board.html"
+                                class="hover:text-accent transition-colors font-light">Community</a></li>
                         <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
-                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
                     </ul>
                 </div>
                 <div class="reveal">
                     <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
                     <ul class="space-y-2 text-gray-300">
-                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms & Conditions</a></li>
-                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
+                                Conditions</a></li>
+                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
+                                Policy</a></li>
                     </ul>
                 </div>
                 <div class="reveal">
@@ -516,4 +521,5 @@
     <script src="assets/js/script.js"></script>
     <script src="assets/js/news.js"></script>
 </body>
+
 </html>
