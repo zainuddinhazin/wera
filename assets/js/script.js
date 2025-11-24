@@ -28,8 +28,8 @@ function updateCountdown() {
 // Scroll Animations - Fixed Version
 function initScrollAnimations() {
     const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
+        threshold: 0, // Trigger as soon as 1px is visible
+        rootMargin: '0px' // No offset
     };
 
     const observer = new IntersectionObserver((entries) => {
@@ -44,13 +44,14 @@ function initScrollAnimations() {
 
     // Observe all reveal elements
     document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
-        // Only observe elements that aren't in the initial viewport
         const rect = el.getBoundingClientRect();
-        if (rect.top > window.innerHeight) {
-            observer.observe(el);
-        } else {
-            // Elements in initial viewport get animation immediately
+        // If element is completely above the viewport (scrolled past), show it immediately
+        if (rect.bottom < 0) {
             el.classList.add('active');
+        } else {
+            // Observe everything else (in viewport or below viewport)
+            // IntersectionObserver handles in-viewport elements immediately
+            observer.observe(el);
         }
     });
 }
@@ -59,22 +60,22 @@ function initScrollAnimations() {
 function initTabs() {
     const tabs = document.querySelectorAll('.tab-link');
     const sections = document.querySelectorAll('.tab-section');
-    
+
     tabs.forEach(tab => {
         tab.addEventListener('click', (e) => {
             e.preventDefault();
             const targetId = tab.getAttribute('href').substring(1);
-            
+
             // Update active tab
             tabs.forEach(t => t.classList.remove('active'));
             tab.classList.add('active');
-            
+
             // Show target section
             sections.forEach(section => {
                 section.classList.add('hidden');
             });
             document.getElementById(targetId).classList.remove('hidden');
-            
+
             // Scroll to section
             document.getElementById(targetId).scrollIntoView({
                 behavior: 'smooth',
@@ -84,8 +85,23 @@ function initTabs() {
     });
 }
 
+// Fallback: Scroll event listener for guaranteed visibility
+function checkRevealOnScroll() {
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right:not(.active)').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 50) {
+            el.classList.add('active');
+        }
+    });
+}
+
+window.addEventListener('scroll', checkRevealOnScroll);
+// Run once on init
+checkRevealOnScroll();
+
+
 // Initialize when DOM is loaded
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     // Initialize countdown
     updateCountdown();
     setInterval(updateCountdown, 60000);
@@ -93,16 +109,19 @@ document.addEventListener('DOMContentLoaded', function() {
     // Initialize scroll animations
     initScrollAnimations();
 
+    // Re-check animations after full page load (images, etc.) to handle layout shifts
+    window.addEventListener('load', initScrollAnimations);
+
     // Initialize tabs if on SEA Games page
     if (document.querySelector('.tab-link')) {
         initTabs();
     }
 
     // Close mobile menu when clicking outside
-    document.addEventListener('click', function(event) {
+    document.addEventListener('click', function (event) {
         const mobileMenu = document.getElementById('mobileMenu');
         const menuButton = document.querySelector('[onclick="toggleMobileMenu()"]');
-        
+
         if (menuButton && !menuButton.contains(event.target) && mobileMenu && !mobileMenu.contains(event.target)) {
             mobileMenu.classList.remove('active');
         }
@@ -124,9 +143,6 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
-
-    // Re-initialize animations on window resize
-    window.addEventListener('resize', initScrollAnimations);
 });
 
 // Re-check animations on scroll

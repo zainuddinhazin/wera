@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - WERA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+</head>
+
+<body class="bg-dark-bg font-poppins">
+    <!-- Header -->
+    <header class="header-bg text-white sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <img src="assets/img/logo-primary.png" alt="WERA Logo" class="h-12">
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex space-x-1">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="news.html" class="nav-link active">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button class="btn-secondary text-sm">Login</button>
+                    <button class="lg:hidden text-2xl" onclick="toggleMobileMenu()">☰</button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
+                <div class="flex flex-col space-y-2 py-4">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="news.html" class="nav-link active">News</a>
+                    <a href="athletes.html" class="nav-link">Athletes</a>
+                    <a href="schedule.html" class="nav-link">Schedule</a>
+                    <a href="sea-games-tracker.html" class="nav-link">SEA Games</a>
+                    <a href="community-notice-board.html" class="nav-link">Community</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <main class="py-12 min-h-screen">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <!-- Breadcrumb -->
+                <div class="flex items-center space-x-2 text-gray-400 mb-8 text-sm">
+                    <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                    <span>/</span>
+                    <a href="news.html" class="hover:text-accent transition-colors">News</a>
+                    <span>/</span>
+                    <span class="text-white truncate" id="breadcrumb-title">Article Title</span>
+                </div>
+
+                <!-- Article Header -->
+                <div class="mb-8">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span id="article-category" class="category-badge">Category</span>
+                        <span id="article-date" class="text-gray-400 text-sm">Date</span>
+                    </div>
+                    <h1 id="article-title" class="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">Article
+                        Title</h1>
+
+                    <div class="flex items-center justify-between border-y border-dark-border py-4">
+                        <div class="flex items-center space-x-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-dark-card flex items-center justify-center text-accent font-bold text-lg">
+                                <span id="author-initial">A</span>
+                            </div>
+                            <div>
+                                <p id="article-author" class="text-white font-medium">Author Name</p>
+                                <p id="article-readtime" class="text-gray-400 text-xs">Read Time</p>
+                            </div>
+                        </div>
+                        <div class="flex space-x-3">
+                            <button class="text-gray-400 hover:text-accent transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z" />
+                                </svg>
+                            </button>
+                            <button class="text-gray-400 hover:text-accent transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Image -->
+                <div class="mb-10 rounded-2xl overflow-hidden shadow-2xl">
+                    <img id="article-image" src="" alt="Article Image" class="w-full h-auto object-cover">
+                </div>
+
+                <!-- Article Body -->
+                <article id="article-content" class="prose prose-invert max-w-none text-gray-300">
+                    <!-- Content will be injected here -->
+                </article>
+
+                <!-- Related Articles -->
+                <div id="related-articles-container" class="mt-16 pt-10 border-t border-dark-border hidden">
+                    <h3 class="text-2xl font-bold text-white mb-8">Related Articles</h3>
+                    <div id="related-articles-grid" class="grid md:grid-cols-3 gap-6">
+                        <!-- Related items injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-card border-t border-dark-border py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="assets/img/logo-alt.png" alt="WERA Logo" class="h-10">
+                    </div>
+                    <p class="text-gray-300 font-light">The Heart of Malaysian Sports</p>
+                    <div class="flex space-x-3 mt-4">
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">f</span>
+                        </div>
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">t</span>
+                        </div>
+                        <div
+                            class="w-10 h-10 bg-dark-border rounded-lg flex items-center justify-center hover:bg-accent transition-colors cursor-pointer">
+                            <span class="text-white font-bold">in</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
+                        <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
+                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                                Games</a></li>
+                        <li><a href="community-notice-board.html"
+                                class="hover:text-accent transition-colors font-light">Community</a></li>
+                        <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
+                                Conditions</a></li>
+                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
+                                Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-accent brand-font">Contact</h4>
+                    <ul class="space-y-2 text-gray-300 font-light">
+                        <li>Email: info@wera.com</li>
+                        <li>Phone: +603 1234 5678</li>
+                        <li>Kuala Lumpur, Malaysia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400">
+                <p class="font-light">&copy; 2025 WERA. All rights reserved. #THESTORYOFUS #CERITAKITA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/articles-data.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get article ID from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            let articleId = urlParams.get('id');
+
+            // Fallback to hash if no query param
+            if (!articleId && window.location.hash) {
+                // Support #1 or #id=1
+                const hash = window.location.hash.substring(1);
+                if (hash.startsWith('id=')) {
+                    articleId = hash.replace('id=', '');
+                } else {
+                    articleId = hash;
+                }
+            }
+
+            console.log('Article ID:', articleId);
+            console.log('Articles data:', window.articles);
+
+            if (!articleId || !window.articles || !window.articles[articleId]) {
+                document.body.innerHTML = `
+                    <div style="color: white; padding: 50px; text-align: center;">
+                        <h1 style="font-size: 2em; margin-bottom: 20px;">Error: Article not found</h1>
+                        <p>Current URL: ${window.location.href}</p>
+                        <p>Search Params: ${window.location.search}</p>
+                        <p>Hash: ${window.location.hash}</p>
+                        <p>Article ID: ${articleId}</p>
+                        <p>Window.articles exists: ${!!window.articles}</p>
+                        <p>Keys: ${window.articles ? Object.keys(window.articles).join(', ') : 'N/A'}</p>
+                        <a href="news.html" style="color: #00ff00; text-decoration: underline; margin-top: 20px; display: inline-block;">Return to News</a>
+                    </div>
+                `;
+                return;
+            }
+
+            const article = window.articles[articleId];
+
+            // Populate content
+            document.title = `${article.title} - WERA`;
+            document.getElementById('breadcrumb-title').textContent = article.title;
+            document.getElementById('article-category').textContent = article.category || 'News';
+            document.getElementById('article-category').className = `category-badge category-${(article.category || 'all').toLowerCase().replace(' ', '-')}`;
+            document.getElementById('article-date').textContent = article.date;
+            document.getElementById('article-title').textContent = article.title;
+            document.getElementById('article-author').textContent = article.author || 'WERA Team';
+            document.getElementById('article-readtime').textContent = article.readTime || '3 min read';
+            document.getElementById('author-initial').textContent = (article.author || 'W').charAt(0);
+
+            const img = document.getElementById('article-image');
+            if (article.image) {
+                img.src = article.image;
+            } else {
+                img.style.display = 'none';
+            }
+
+            document.getElementById('article-content').innerHTML = article.content;
+
+            // Handle related articles
+            if (article.related && article.related.length > 0) {
+                const relatedContainer = document.getElementById('related-articles-container');
+                const relatedGrid = document.getElementById('related-articles-grid');
+
+                let hasRelated = false;
+                article.related.forEach(id => {
+                    const relatedArticle = window.articles[id];
+                    if (relatedArticle) {
+                        hasRelated = true;
+                        const card = document.createElement('div');
+                        card.className = 'card p-4 cursor-pointer hover:border-accent transition-colors group';
+                        card.onclick = () => window.location.href = `article.html?id=${id}`;
+                        card.innerHTML = `
+                            <div class="h-40 mb-4 rounded-lg overflow-hidden">
+                                <img src="${relatedArticle.image}" alt="${relatedArticle.title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <span class="text-accent text-xs font-bold uppercase mb-2 block">${relatedArticle.category}</span>
+                            <h4 class="font-bold text-white mb-2 group-hover:text-accent transition-colors line-clamp-2">${relatedArticle.title}</h4>
+                            <p class="text-gray-400 text-xs">${relatedArticle.date}</p>
+                        `;
+                        relatedGrid.appendChild(card);
+                    }
+                });
+
+                if (hasRelated) {
+                    relatedContainer.classList.remove('hidden');
+                }
+            }
+        });
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+
+</html>

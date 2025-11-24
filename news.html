@@ -429,38 +429,6 @@
                         <button
                             class="px-4 py-2 bg-dark-card border border-dark-border rounded-lg text-white hover:bg-accent transition-colors">Next</button>
                     </div>
-                </main>
-            </div>
-        </div>
-    </section>
-
-    <!-- Article Detail Modal -->
-    <div id="article-modal" class="fixed inset-0 bg-black/80 z-50 hidden overflow-y-auto">
-        <div class="min-h-screen px-4 py-8">
-            <div class="max-w-4xl mx-auto bg-dark-card rounded-2xl border border-dark-border">
-                <div class="p-6 border-b border-dark-border">
-                    <div class="flex justify-between items-center">
-                        <h2 id="modal-title" class="text-2xl font-bold text-white"></h2>
-                        <button onclick="closeArticle()" class="text-gray-400 hover:text-white">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M6 18L18 6M6 6l12 12"></path>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-                <div id="modal-content" class="p-6">
-                    <!-- Article content will be loaded here -->
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="bg-dark-card border-t border-dark-border py-12">
-        <div class="container mx-auto px-4">
-            <div class="grid md:grid-cols-4 gap-8">
-                <div class="reveal">
                     <div class="flex items-center space-x-3 mb-6">
                         <img src="assets/img/logo-alt.png" alt="WERA Logo" class="h-10">
                     </div>
@@ -479,47 +447,49 @@
                             <span class="text-white font-bold">in</span>
                         </div>
                     </div>
-                </div>
-                <div class="reveal">
-                    <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
-                    <ul class="space-y-2 text-gray-300">
-                        <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
-                        <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
-                        <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
-                                Games</a></li>
-                        <li><a href="community-notice-board.html"
-                                class="hover:text-accent transition-colors font-light">Community</a></li>
-                        <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
-                        <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="reveal">
-                    <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
-                    <ul class="space-y-2 text-gray-300">
-                        <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
-                                Conditions</a></li>
-                        <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
-                                Policy</a></li>
-                    </ul>
-                </div>
-                <div class="reveal">
-                    <h4 class="font-bold mb-4 text-accent brand-font">Contact</h4>
-                    <ul class="space-y-2 text-gray-300 font-light">
-                        <li>Email: info@wera.com</li>
-                        <li>Phone: +603 1234 5678</li>
-                        <li>Kuala Lumpur, Malaysia</li>
-                    </ul>
-                </div>
             </div>
-            <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400">
-                <p class="font-light">&copy; 2025 WERA. All rights reserved. #THESTORYOFUS #CERITAKITA</p>
+            <div class="reveal">
+                <h4 class="font-bold mb-4 text-accent brand-font">Quick Links</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="index.html" class="hover:text-accent transition-colors font-light">Home</a></li>
+                    <li><a href="news.html" class="hover:text-accent transition-colors font-light">News</a></li>
+                    <li><a href="sea-games-tracker.html" class="hover:text-accent transition-colors font-light">SEA
+                            Games</a></li>
+                    <li><a href="community-notice-board.html"
+                            class="hover:text-accent transition-colors font-light">Community</a></li>
+                    <li><a href="about.html" class="hover:text-accent transition-colors font-light">About</a></li>
+                    <li><a href="contact.html" class="hover:text-accent transition-colors font-light">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="reveal">
+                <h4 class="font-bold mb-4 text-accent brand-font">Legal</h4>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="terms.html" class="hover:text-accent transition-colors font-light">Terms &
+                            Conditions</a></li>
+                    <li><a href="privacy.html" class="hover:text-accent transition-colors font-light">Privacy
+                            Policy</a></li>
+                </ul>
+            </div>
+            <div class="reveal">
+                <h4 class="font-bold mb-4 text-accent brand-font">Contact</h4>
+                <ul class="space-y-2 text-gray-300 font-light">
+                    <li>Email: info@wera.com</li>
+                    <li>Phone: +603 1234 5678</li>
+                    <li>Kuala Lumpur, Malaysia</li>
+                </ul>
             </div>
         </div>
-    </footer>
+        <div class="border-t border-dark-border mt-8 pt-8 text-center text-gray-400">
+            <p class="font-light">&copy; 2025 WERA. All rights reserved. #THESTORYOFUS #CERITAKITA</p>
+        </div>
+        </div>
+        </footer>
 
-    <script src="assets/js/script.js"></script>
-    <script src="assets/js/news.js"></script>
+        <script src="assets/js/script.js"></script>
+        <script src="assets/js/articles-data.js"></script>
+        <script src="assets/js/news.js"></script>
+
 </body>
 
 </html>
